@@ -83,6 +83,15 @@ redirect_from: "/readers/"
 * [The Ants of God are Queer Fish](http://antsofgodarequeerfish.blogspot.com), Daniel Petersen, Scotland
 * [Yet Another Lafferty Blog](http://www.yetanotherlaffertyblog.com/), Kevin Cheek, USA
 
+## Podcasts {#podcasts}
+
+* 2025, [Lafferty's Fourth Mansions](https://aaronirber.substack.com/p/laffertys-fourth-mansions-ft-gregorio-861), Aaron Irber with Gregorio Montejo, *I Might Believe in Faeries*
+* 2023, [R. A. Lafferty: The Grumpy Old Man from Tulsa](https://aaronirber.substack.com/p/r-a-lafferty-the-grumpy-old-man-from-af2), Aaron Irber with Gregorio Montejo, *I Might Believe in Faeries*
+
+## Ebooks {#ebooks}
+
+* 2021, [Short Fiction](https://standardebooks.org/ebooks/r-a-lafferty/short-fiction), R. A. Lafferty, Standard Ebooks
+
 ## International {#international}
 
 <a href="http://www.deboekenplank.nl/naslag/aut/l/lafferty_r.htm">

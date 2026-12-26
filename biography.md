@@ -23,10 +23,16 @@ redirect_from: /tributes/
 * [listes.sf](http://web.archive.org/web/20030408031523/http://perso.wanadoo.fr/listes.sf/lafferty/bio.htm) (French), [translation](https://translate.google.com/translate?sl=fr&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Fweb.archive.org%2Fweb%2F20030408031523%2Fhttp%3A%2F%2Fperso.wanadoo.fr%2Flistes.sf%2Flafferty%2Fbio.htm&edit-text=) 
 * [Lafferty and His World](http://www.academia.edu/329007/Lafferty_and_His_World), Andrew Ferguson
 * [How Lafferty Wrote](http://ralafferty.tumblr.com/post/74655381463/how-lafferty-wrote), Andrew Ferguson
+* [Bio](https://ralafferty.com/bio/), Andrew Ferguson
 
 
 ## Tributes {#tributes}
 
+* 2026, [The Obscure Sci-Fi Author Who Became Tulsa's Tall-Tale Biographer](https://thepickup.com/the-obscure-sci-fi-author-who-became-tulsas-tall-tale-biographer), David Chandler, The Pickup
+* 2021, [Who Is R. A. Lafferty? And Is He the Best Sci-Fi Writer Ever?](https://www.wired.com/story/who-is-r-a-lafferty-best-sci-fi-writer-ever/), Jason Kehe, Wired
+* 2021, [LaffCon 5](https://ralafferty.com/2021/06/17/laffcon-5/), Andrew Ferguson
+* 2019, [Such Abnormal Activity: On 'The Best of R. A. Lafferty'](https://lareviewofbooks.org/article/such-abnormal-activity-on-the-best-of-r-a-lafferty/), Matt Keeley, Los Angeles Review of Books
+* 2019, [(Re)Introducing R. A. Lafferty, a 'Master' for the past, present, and future](https://www.loa.org/news-and-views/1571-reintroducing-r-a-lafferty-a-8220master8221-for-the-past-present-and-future/), Andrew Ferguson, Library of America
 * 2014, [Lafferty Lost and Found](http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete), Natasha Ball, This Land Press
 * 2014, [The secret sci-fi genius more than ready for a comeback](http://www.theguardian.com/books/booksblog/2014/aug/13/ra-lafferty-secret-sci-fi-genius-poised-for-comeback), David Barnett, The Guardian
 * 2014, [Gaiman Touts Lafferty](http://blogs.wsj.com/speakeasy/2014/07/23/gaiman-touts-lafferty-obrien-while-discussing-the-thirteen-clocks/), Wall St. Journal
@@ -44,6 +50,12 @@ redirect_from: /tributes/
 * 1998, [Ray's "office"](http://web.archive.org/web/20050828204624/http://www.keithpurtell.com/kthings/body_lafferty.htm), Keith Purtell
 * 1992, [The Pleasure of Reading R. A. Lafferty](http://efanzines.com/SFC/ScratchPad/scrat023.pdf) (pdf), Elaine Cochrane
 * 1979, [A Reader's Guide to Science Fiction](http://antsofgodarequeerfish.blogspot.com/2011/08/readers-guide-to-science-fiction-on-r.html), Baird Searles et. al
+
+## Criticism {#criticism}
+
+* 2025, [Monkeying around with fact and fiction: radical epistemology and reactionary metaphysics in the work of R.A. Lafferty](https://doi.org/10.1080/0950236X.2025.2546308), Paul Saka, *Textual Practice*
+* 2025, [Good Weather for Gory Doppelgängers: Ecomonstrous Doubles, Eidolons, and Fetches in Three Tales by R. A. Lafferty](https://doi.org/10.1007/978-3-031-83231-4_14), Daniel Otto Jack Petersen, *Uncanny Doubles*
+* 2020, ['You Are the Old Entrapped Dreams of the Coyote's Brains…': Ecomonstrous poetics and weird bioregionalism in the fiction of R. A. Lafferty](https://theses.gla.ac.uk/81615/), Daniel O. J. Petersen, PhD thesis, University of Glasgow
 
 ## Introductions {#introductions}
 

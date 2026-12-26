@@ -662,6 +662,51 @@
 	"geography":"USA",
 	"title":"Centipede Press released #2 of 12 collector volumes",
 	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2019-loa",
+	"year":"2019",
+	"month":"September",
+	"geography":"USA",
+	"title":"Library of America reissued <a href=\"https://www.penguinrandomhouse.com/books/645297/past-master-by-r-a-lafferty/\"><em>Past Master</em></a>",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2020-feast",
+	"year":"2020",
+	"month":"December",
+	"geography":"USA",
+	"title":"<a href=\"https://www.feastoflaughter.org/\">Feast of Laughter, Vol. 5</a>, <em>Ktistec Press</em>",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2021-tor",
+	"year":"2021",
+	"month":"February",
+	"geography":"USA",
+	"title":"Tor Essentials published the US edition of <a href=\"https://us.macmillan.com/books/9781250778680/thebestofralafferty/\"><em>The Best of R. A. Lafferty</em></a>",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2021-centipede",
+	"year":"2021",
+	"geography":"USA",
+	"title":"Centipede Press released <a href=\"https://www.centipedepress.com/sf/lafferty6.html\"><em>The Man Who Never Was</em></a>, Collected Short Fiction, Vol. 6",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2023-centipede",
+	"year":"2023",
+	"geography":"USA",
+	"title":"Centipede Press released <a href=\"https://www.centipedepress.com/sf/lafferty7.html\"><em>Mad Man</em></a>, Collected Short Fiction, Vol. 7",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2025-centipede",
+	"year":"2025",
+	"geography":"USA",
+	"title":"Centipede Press released <a href=\"https://www.centipedepress.com/sf/lafferty8.html\"><em>The Man Who Lost His Magic</em></a>, Collected Short Fiction, Vol. 8",
+	"icon":"fa-money",
 	}
     ]
 }
