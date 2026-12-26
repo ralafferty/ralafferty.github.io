@@ -113,7 +113,7 @@ It appears that no inventory was taken of Lafferty's personal library before it 
 &middot;&nbsp;[wikipedia](http://en.wikipedia.org/wiki/The_Decline_of_the_West)
 &middot;&nbsp;[goodreads](http://www.goodreads.com/book/show/801754.The_Decline_of_the_West#other_reviews)
 &middot;&nbsp;[archive.org](https://archive.org/details/Decline-Of-The-West-Oswald-Spengler)
-&middot;&nbsp;[kindle](www.amazon.com/Decline-West-Vol-Full-Formatting-ebook/dp/B00BH1NQOI/)
+&middot;&nbsp;[kindle](https://www.amazon.com/Decline-West-Vol-Full-Formatting-ebook/dp/B00BH1NQOI/)
 &middot;&nbsp;[used](http://used.addall.com/SuperRare/submitRare.cgi?author=Oswald+Spengler&title=+The+Decline+of+the+West)
 &middot;&nbsp;[preview](http://books.google.com/books?id=jYjYLoGSsQgC&printsec=frontcover#v=onepage&q&f=false)
 
