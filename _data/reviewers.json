@@ -4,37 +4,37 @@
 	{
 		"id":"aferguson",
 		"name":"Andrew Ferguson",
-		"url":"http://ralafferty.tumblr.com",
+		"url":"https://ralafferty.tumblr.com",
 		"country":"USA"
 	},
 	{
 		"id":"dpetersen",
 		"name":"Daniel Petersen",
-		"url":"http://antsofgodarequeerfish.blogspot.com",
+		"url":"https://antsofgodarequeerfish.blogspot.com",
 		"country":"Scotland"
 	},
 	{
 		"id":"trawlerman",
 		"name":"trawlerman",
-		"url":"http://failingevenbetter.blogspot.com",
+		"url":"https://failingevenbetter.blogspot.com",
 		"country":"USA"
 	},
 	{
 		"id":"kcheek",
 		"name":"Kevin Cheek",
-		"url":"http://www.yetanotherlaffertyblog.com/",
+		"url":"https://www.yetanotherlaffertyblog.com/",
 		"country":"USA"
 	},
 	{
 		"id":"bmunro",
 		"name":"Bruce Munro",
-		"url":"http://quantumbranching.deviantart.com/",
+		"url":"https://quantumbranching.deviantart.com/",
 		"country":"USA"
 	},
 	{
 		"id":"farhim",
 		"name":"Matan Farhi",
-		"url":"http://farhifarhi.blogspot.com/",
+		"url":"https://farhifarhi.blogspot.com/",
 		"country":"USA"
 	},
 	{
@@ -52,7 +52,7 @@
 	{
 		"id":"pkincaid",
 		"name":"Paul Kincaid",
-		"url":"http://ttdlabyrinth.wordpress.com",
+		"url":"https://ttdlabyrinth.wordpress.com",
 		"country":"UK"
 	},
 	{
@@ -89,12 +89,12 @@
 	{
 		"id":"mathfiction",
 		"name":"Math Fiction",
-		"url":"http://kasmana.people.cofc.edu/MATHFICT"
+		"url":"https://kasmana.people.cofc.edu/MATHFICT"
 	},
 	{
 		"id":"happinessisfree",
 		"name":"D.S.",
-		"url":"http://happinessisfreesf.blogspot.com"
+		"url":"https://happinessisfreesf.blogspot.com"
 	},
 	{
 		"id":"pdamien",
@@ -104,7 +104,7 @@
 	{
 		"id":"gschmidt",
 		"name":"Gil Schmidt",
-		"url":"http://gilthejenius.blogspot.com"
+		"url":"https://gilthejenius.blogspot.com"
 	},
 	{
 		"id":"mmorrow",
@@ -117,7 +117,7 @@
 	{
 		"id":"muk",
 		"name":"Mulle Kybernetik",
-		"url":"http://www.mulle-kybernetik.com/RAL"
+		"url":"https://www.mulle-kybernetik.com/RAL"
 	},
 	{
 		"id":"afabulinus",
@@ -127,17 +127,17 @@
 	{
 		"id":"lafferty",
 		"name":"R.A. Lafferty",
-		"url":"http://www.ralafferty.org"
+		"url":"https://www.ralafferty.org"
 	},
 	{
 		"id":"goodreads",
 		"name":"Goodreads",
-		"url":"http://www.goodreads.com"
+		"url":"https://www.goodreads.com"
 	},
 	{
 		"id":"amazon",
 		"name":"Amazon",
-		"url":"http://www.amazon.com"
+		"url":"https://www.amazon.com"
 	},
 	{
 		"id":"eastoflaughter",
@@ -151,17 +151,17 @@
 	{
 		"id":"bcyca",
 		"name":"Grand Lodge of BC",
-		"url":"http://freemasonry.bcy.ca/fiction/lafferty.html"
+		"url":"https://freemasonry.bcy.ca/fiction/lafferty.html"
 	},
 	{
 		"id":"scrook",
 		"name":"Simon Crook",
-		"url":"http://thegrammarofmatter.wordpress.com"
+		"url":"https://thegrammarofmatter.wordpress.com"
 	},
 	{
 		"id":"jbarberi",
 		"name":"Jacques Barberi",
-		"url":"http://www.belial.fr/jacques-barberi/"
+		"url":"https://www.belial.fr/jacques-barberi/"
 	},
 	{
 		"id":"milora",
@@ -171,37 +171,37 @@
 	{
 		"id":"mmoskowitz",
 		"name":"Mark Moskowitz",
-		"url":"http://www.stonereader.net/"
+		"url":"https://www.stonereader.net/"
 	},
 	{
 		"id":"jboaz",
 		"name":"Joachim Boaz",
-		"url":"http://sciencefictionruminations.wordpress.com"
+		"url":"https://sciencefictionruminations.wordpress.com"
 	},
 	{
 		"id":"wikipedia",
 		"name":"Wikipedia",
-		"url":"http://wikipedia.org"
+		"url":"https://wikipedia.org"
 	},
 	{
 		"id":"tarbandu",
 		"name":"tarbandu",
-		"url":"http://theporporbooksblog.blogspot.co.uk"
+		"url":"https://theporporbooksblog.blogspot.co.uk"
 	},
 	{
 		"id":"uchronia",
 		"name":"Uchronia",
-		"url":"http://www.uchronia.net"
+		"url":"https://www.uchronia.net"
 	},
 	{
 		"id":"tor",
 		"name":"Tor.com",
-		"url":"http://www.tor.com"
+		"url":"https://www.tor.com"
 	},
 	{
 		"id":"nilf",
 		"name":"NILF-Italy",
-		"url":"http://www.fantascienza.com"
+		"url":"https://www.fantascienza.com"
 	},
 	{
 		"id":"arthurb",
@@ -216,7 +216,7 @@
 	{
 		"id":"abudrys",
 		"name":"Algis Budrys",
-		"url":"http://en.wikipedia.org/wiki/Algis_Budrys"
+		"url":"https://en.wikipedia.org/wiki/Algis_Budrys"
 	},
 	{
 		"id":"mashley",
@@ -234,14 +234,14 @@
 	{
 		"id":"dlangford",
 		"name":"David Langford",
-		"url":"http://en.wikipedia.org/wiki/David_Langford",
-		"isfdb":"http://www.isfdb.org/cgi-bin/ea.cgi?752",
+		"url":"https://en.wikipedia.org/wiki/David_Langford",
+		"isfdb":"https://www.isfdb.org/cgi-bin/ea.cgi?752",
 		"country":"UK"
 	},
 	{
 		"id":"twalters",
 		"name":"Trent Walters",
-		"url":"http://apbsal.blogspot.com"
+		"url":"https://apbsal.blogspot.com"
 	},
 	{
 		"id":"ddammassa",
@@ -250,14 +250,14 @@
 	{
 		"id":"ngaiman",
 		"name":"Neil Gaiman",
-		"isfdb":"http://www.isfdb.org/cgi-bin/ea.cgi?410",
+		"isfdb":"https://www.isfdb.org/cgi-bin/ea.cgi?410",
 		"url":"https://neil-gaiman.tumblr.com",
 		"country":"USA"
 	},
 	{
 		"id":"gfeeley",
 		"name":"Gregory Feeley",
-		"isfdb":"http://www.isfdb.org/cgi-bin/ea.cgi?107",
+		"isfdb":"https://www.isfdb.org/cgi-bin/ea.cgi?107",
 		"country":"USA"
 	},
 	{
