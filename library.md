@@ -77,7 +77,7 @@ It appears that no inventory was taken of Lafferty's personal library before it 
 > "There's lots of information on its 12,000 pages.  When I wonder 'What was it really like?' I look up the key city of a place.  If it had a Bishop, it had a history.  There are entries as droll as tales out of Chaucer.  The color and flavor are to be found everywhere." ---R.A.L.&nbsp;[^anderson93]
 
 &middot;&nbsp;[wikipedia](http://en.wikipedia.org/wiki/Catholic_Encyclopedia)
-&middot;&nbsp;[oce](http://oce.catholic.com)
+&middot;&nbsp;[oce](https://web.archive.org/web/20080820073518/http://oce.catholic.com/)
 &middot;&nbsp;[archive.org](https://archive.org/search.php?query=collection%3A%22toronto%22%20AND%20%28catholic%20AND%20creator%3A%22Herbermann%2C%20Charles%20George%2C%201840-1916%22%29)
 &middot;&nbsp;[kindle](http://www.amazon.com/Catholic-Encyclopedia-International-Constitution-Discipline-ebook/dp/B00I1M4HLC/)
   </td>
@@ -112,7 +112,7 @@ It appears that no inventory was taken of Lafferty's personal library before it 
 
 &middot;&nbsp;[wikipedia](http://en.wikipedia.org/wiki/The_Decline_of_the_West)
 &middot;&nbsp;[goodreads](http://www.goodreads.com/book/show/801754.The_Decline_of_the_West#other_reviews)
-&middot;&nbsp;[archive.org](https://archive.org/details/Decline-Of-The-West-Oswald-Spengler)
+&middot;&nbsp;[archive.org](https://archive.org/details/declineofwestvol0000spen)
 &middot;&nbsp;[kindle](https://www.amazon.com/Decline-West-Vol-Full-Formatting-ebook/dp/B00BH1NQOI/)
 &middot;&nbsp;[used](http://used.addall.com/SuperRare/submitRare.cgi?author=Oswald+Spengler&title=+The+Decline+of+the+West)
 &middot;&nbsp;[preview](http://books.google.com/books?id=jYjYLoGSsQgC&printsec=frontcover#v=onepage&q&f=false)
@@ -289,7 +289,7 @@ Includes 34 illustrations by G.K. Chesterton.
 
 &middot; [wikipedia](http://en.wikipedia.org/wiki/Ronald_Knox)
 &middot; [society](http://www.ronaldknoxsociety.com/)
-&middot; [the point](http://catholicism.org/problem-knox.html)
+&middot; [the point](https://web.archive.org/web/20190822230803/http://catholicism.org/problem-knox.html)
 &middot; [archive.org](https://archive.org/search.php?query=creator%3A%22Knox%2C+Ronald+Arbuthnott)
 &middot; [amazon](http://www.amazon.com/Literary-distractions-Ronald-Arbuthnott-Knox/dp/B002C0904I)
 &middot; [amazon](http://www.amazon.com/Ronald-Arbuthnott-Knox/e/B001IXRX6W)
@@ -361,7 +361,7 @@ Interlinear Greek-Hebrew-English Old Testament.
 &middot; [amazon](http://www.amazon.com/Bret-Harte/e/B001IZPNVC)
   * <span class="stitle">[Lafcadio Hearn](http://en.wikipedia.org/wiki/Lafcadio_Hearn "known best for his books about Japan, especially his collections of Japanese legends and ghost stories")</span> (1904)
 &middot; [Kwaidan](http://en.wikipedia.org/wiki/Kwaidan:_Stories_and_Studies_of_Strange_Things)
-&middot; [manybooks](http://manybooks.net/titles/hearnlafetext98kwidn10.html)
+&middot; [manybooks](https://web.archive.org/web/20250427170850/https://manybooks.net/titles/hearnlafetext98kwidn10.html)
 &middot; [goodreads](http://www.goodreads.com/author/show/35238.Lafcadio_Hearn)
 &middot; [amazon](http://www.amazon.com/Lafcadio-Hearn/e/B001ITXE0A)
   * <span class="stitle">[W. Somerset Maugham](http://en.wikipedia.org/wiki/W._Somerset_Maugham "British playwright, novelist and short story writer. He was among the most popular writers of his era and reputedly the highest paid author during the 1930s.")</span> (1965)
@@ -441,7 +441,7 @@ Interlinear Greek-Hebrew-English Old Testament.
 &middot; [society](http://www.cobdencentre.org/)
 &middot; [archive.org](https://archive.org/details/politicalwritingimg01cobduoft)
   * <span class="stitle">[Frédéric Ozanam](http://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Ozanam "... founded with fellow students the Conference of Charity, later known as the Society of Saint Vincent de Paul.")</span> (1853)
-&middot; [quotes](http://vinformation.famvin.org/vincentian-formation-resources/prayers-celebrations-seasonal/door-of-faith-frederic-ozanam/)
+&middot; [quotes](https://web.archive.org/web/20170326124304/http://vinformation.famvin.org/vincentian-formation-resources/prayers-celebrations-seasonal/door-of-faith-frederic-ozanam/)
 &middot; [50m video](http://vimeo.com/81188301 "... outlines the principles of Catholic social teaching and demonstrates that the writings and thoughts of Frederic Ozanam captured those ideals almost a century before...")
 &middot; [Letters](https://archive.org/details/lettersoffred00ozanuoft)
 &middot; [Bio](https://archive.org/details/fredericozanampr00omea)

@@ -17,7 +17,7 @@ redirect_from: /tributes/
 
 * [Wikipedia](https://en.wikipedia.org/wiki/R._A._Lafferty) 
 * [Timeline](/biography/timeline)
-* Interviews of R.A. Lafferty: [1979](http://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/) &nbsp;&middot;&nbsp; [1983](http://books.google.com/books?id=RHZ_CEPVucgC&pg=PA72&dq=darrell+schweitzer+%22r.a.+lafferty%22&hl=en&sa=X&ei=0QVBVL3tFOmPsQTuhIB4&ved=0CCUQuwUwAQ#v=onepage&q=darrell%20schweitzer%20%22r.a.%20lafferty%22&f=false) &nbsp;&middot;&nbsp; [1991](http://www.sanduskyregister.com/opinion/jackson-street-book-club/7267116)
+* Interviews of R.A. Lafferty: [1979](http://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/) &nbsp;&middot;&nbsp; [1983](http://books.google.com/books?id=RHZ_CEPVucgC&pg=PA72&dq=darrell+schweitzer+%22r.a.+lafferty%22&hl=en&sa=X&ei=0QVBVL3tFOmPsQTuhIB4&ved=0CCUQuwUwAQ#v=onepage&q=darrell%20schweitzer%20%22r.a.%20lafferty%22&f=false) &nbsp;&middot;&nbsp; [1991](https://web.archive.org/web/20150730035212/http://www.sanduskyregister.com/opinion/jackson-street-book-club/7267116)
 * [Encyclopedia of Science Fiction](http://www.sf-encyclopedia.com/entry/lafferty_r_a) (2014)
 * [Encyclopedia of Fantasy](http://sf-encyclopedia.co.uk/fe.php?nm=lafferty_r_a), Neil Gaiman (1997)
 * [listes.sf](http://web.archive.org/web/20030408031523/http://perso.wanadoo.fr/listes.sf/lafferty/bio.htm) (French), [translation](https://translate.google.com/translate?sl=fr&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Fweb.archive.org%2Fweb%2F20030408031523%2Fhttp%3A%2F%2Fperso.wanadoo.fr%2Flistes.sf%2Flafferty%2Fbio.htm&edit-text=) 
@@ -33,12 +33,12 @@ redirect_from: /tributes/
 * 2021, [LaffCon 5](https://ralafferty.com/2021/06/17/laffcon-5/), Andrew Ferguson
 * 2019, [Such Abnormal Activity: On 'The Best of R. A. Lafferty'](https://lareviewofbooks.org/article/such-abnormal-activity-on-the-best-of-r-a-lafferty/), Matt Keeley, Los Angeles Review of Books
 * 2019, [(Re)Introducing R. A. Lafferty, a 'Master' for the past, present, and future](https://www.loa.org/news-and-views/1571-reintroducing-r-a-lafferty-a-8220master8221-for-the-past-present-and-future/), Andrew Ferguson, Library of America
-* 2014, [Lafferty Lost and Found](http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete), Natasha Ball, This Land Press
+* 2014, [Lafferty Lost and Found](https://web.archive.org/web/20141109083154/http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete), Natasha Ball, This Land Press
 * 2014, [The secret sci-fi genius more than ready for a comeback](http://www.theguardian.com/books/booksblog/2014/aug/13/ra-lafferty-secret-sci-fi-genius-poised-for-comeback), David Barnett, The Guardian
 * 2014, [Gaiman Touts Lafferty](http://blogs.wsj.com/speakeasy/2014/07/23/gaiman-touts-lafferty-obrien-while-discussing-the-thirteen-clocks/), Wall St. Journal
 * [A Few Words About R.A. Lafferty](http://greatsfandf.com/AUTHORS/RALafferty.php), Eric Walker
 * 2014, [The Key to Reading Lafferty Revealed](http://www.amazon.com/review/RV2VJQK6E754D/ref=cm_cr_dp_title?ie=UTF8&ASIN=0441726070), k wolf
-* 2012, [Secret Crocodiles and Strange Doings](https://grantvillegazette.com/wp/article/publish-516/), Bud Webster
+* 2012, [Secret Crocodiles and Strange Doings](https://web.archive.org/web/20141023103930/https://grantvillegazette.com/wp/article/publish-516/), Bud Webster
 * 2011, [Saved from Drowning](http://floggingbabel.blogspot.com/2011/04/r-lafferty-saved-from-drowning.html), Michael Swanwick
 * 2011, [An Attempt at an Appreciation](http://www.blackgate.com/2011/03/27/ra-lafferty-an-attempt-at-an-appreciation/), Matthew Surridge
 * 2010, [Remembering Ray Lafferty](http://efanzines.com/Challenger/Challenger-32.pdf) (pdf), Joseph L. Green
@@ -72,7 +72,7 @@ redirect_from: /tributes/
 
 ## Interviews {#interviews}
 
-* 1991, Tom Jackson, [*Lan's Lantern #39*](http://www.sanduskyregister.com/opinion/jackson-street-book-club/7267116)
+* 1991, Tom Jackson, [*Lan's Lantern #39*](https://web.archive.org/web/20150730035212/http://www.sanduskyregister.com/opinion/jackson-street-book-club/7267116)
 * [1990](http://www.isfdb.org/cgi-bin/pl.cgi?304652),
 D. Schweitzer & R.J. Whitaker, *Cranky Old Man from Tulsa* 
 * [1987](http://www.locusmag.com/index/t150.htm#A8865), Ron Wolfe, "Counting Grandmothers", *American Fantasy*
@@ -94,15 +94,15 @@ P.S. Price, "R.A. Lafferty, the man and his work", *Phantasmicom #3*
 * 1995, Winner, Oklahoma Dept. of Libraries, [Arrell Gibson Lifetime Achievement Award](https://web.archive.org/web/20091027093656/http://geocities.com/konstiantin/osfw/authors/RAL_sinor_tribute.html), Brad Sinor 
 * 1993, Finalist, [Philip K. Dick Award](http://en.wikipedia.org/wiki/Philip_K._Dick_Award), [Best Original SF Paperback](http://www.sfadb.com/Philip_K_Dick_Award_1993), *Iron Tears*
 * 1993, Winner, [Seiun Award](http://en.wikipedia.org/wiki/Seiun_Award) (Japan), [Foreign Short Fiction](http://www.sfadb.com/Seiun_Awards_1993), *Groaning Hinges of the World*
-* 1991, Shortlist, U of Kansas, [Theodore Sturgeon Award](http://en.wikipedia.org/wiki/Theodore_Sturgeon_Award), [Best Short Story](http://www.locusmag.com/SFAwards/Db/Sturgeon1991.html), *Episodes of the Argo*
-* 1990, Winner, World Fantasy Convention, [Lifetime Achievement Award](http://www.worldfantasy.org/awards/awardslist.html)
+* 1991, Shortlist, U of Kansas, [Theodore Sturgeon Award](http://en.wikipedia.org/wiki/Theodore_Sturgeon_Award), [Best Short Story](https://web.archive.org/web/20150622044101/http://www.locusmag.com/SFAwards/Db/Sturgeon1991.html), *Episodes of the Argo*
+* 1990, Winner, World Fantasy Convention, [Lifetime Achievement Award](https://web.archive.org/web/20160603224153/http://www.worldfantasy.org/awards/awardslist.html)
 * 1983, Finalist, [Philip K. Dick Award](http://en.wikipedia.org/wiki/Philip_K._Dick_Award), [Best Original SF Paperback](http://www.sfadb.com/Philip_K_Dick_Award_1983), *Aurelia*
 * 1979, Guest of Honor, [DeepSouthCon](http://www.smithuel.net/sfchb/hbp2dsc.html)
   &middot; [chapbook](http://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/)
 * 1978, Guest of Honor, [Okcon](http://fancyclopedia.org/okon-78) 
 * 1975, Winner, [Seiun Award](http://en.wikipedia.org/wiki/Seiun_Award) (Japan), [Foreign Short Story](http://www.sfadb.com/Seiun_Awards_1975), *Eurema's Dam*
 * 1973, Winner, [Hugo Award, Best Short Story](http://www.sfadb.com/Hugo_Awards_1973), *Eurema's Dam*
-* 1972, Winner, [The Elves, Gnomes and Little Men’s Science Fiction, Chowder and Marching Society](http://file770.com/?p=8781&cpage=1#comment-90596), [The Invisible Little Man Award](http://fancyclopedia.org/invisible-little-man-award) 
+* 1972, Winner, The Elves, Gnomes and Little Men’s Science Fiction, Chowder and Marching Society, [The Invisible Little Man Award](http://fancyclopedia.org/invisible-little-man-award) 
 &middot; [Lafferty Trophy at University of Tulsa](http://web.archive.org/web/20100723200406/http://www.lib.utulsa.edu/speccoll/collections/lafferty/index3.htm) 
 &middot; [Club History](http://fancyclopedia.org/bay-area)
 &middot; [Rhodomagnetic (fanzine)](http://fanac.org/fanzines/Rhodomagnetic/)
@@ -114,7 +114,7 @@ P.S. Price, "R.A. Lafferty, the man and his work", *Phantasmicom #3*
 * [The Independent](http://www.independent.co.uk/news/obituaries/r-a-lafferty-9132908.html)
 * [New York Times](http://www.nytimes.com/2002/03/29/us/rafael-a-lafferty-87-science-fiction-writer.html)
 * [Locus Online](http://www.locusmag.com/2002/Reviews/Lalumiere06_PastMasters.html)
-* [Science Fiction Writers of America](http://www.sfwa.org/archive/news/lafferty.htm)
+* [Science Fiction Writers of America](https://web.archive.org/web/20150222014758/http://www.sfwa.org/archive/news/lafferty.htm)
 * [SFX Magazine](http://www.ansible.co.uk/sfx/sfx092.html), David Langford
 * [Chad Love](http://mallardofdiscontent.blogspot.com/2011/07/re-visiting-some-old-stuff.html)
 * [Michael Cassutt](http://web.archive.org/web/20060629103807/http://www.scifi.com/sfw/issue260/cassutt.html)

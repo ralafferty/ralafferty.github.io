@@ -43,7 +43,7 @@ In a 1979 interview, R. A. Lafferty [told](http://hieronymopolis.wordpress.com/2
 > [iri'ni](http://en.wikipedia.org/wiki/Irene_%28given_name%29 "Greek"), 
 > [salaam](http://en.wikipedia.org/wiki/Salaam "Arabic"), 
 > [scholem](http://en.wikipedia.org/wiki/Shalom_aleichem "Yiddish"), 
-> [heiwa](http://japanese.about.com/od/wordoftheday/p/word149.htm "Japanese"), 
+> [heiwa](https://web.archive.org/web/20170223195828/http://japanese.about.com/od/wordoftheday/p/word149.htm "Japanese"), 
 > [amani](http://en.bab.la/dictionary/swahili-english/amani "Swahili"),
 > [perdamaian](http://en.wikipedia.org/wiki/World_Peace_Gong "Indonesian"), 
 > [sulh](http://en.wikipedia.org/wiki/Sulh "Arabic"),
@@ -53,7 +53,7 @@ In a 1979 interview, R. A. Lafferty [told](http://hieronymopolis.wordpress.com/2
 > [vrede](http://en.wiktionary.org/wiki/vrede#Dutch "Dutch"), 
 > [frieden](http://www.collinsdictionary.com/dictionary/english-german/peace "German"), 
 > [síocháin](http://en.wiktionary.org/wiki/s%C3%ADoch%C3%A1in "Irish"),
-> [mirno](http://www.wordsense.eu/mirno "Serbo-Croatian")."
+> [mirno](https://web.archive.org/web/20241229043836/http://www.wordsense.eu/mirno "Serbo-Croatian")."
 
 Lafferty's list of sixteen non-English words concluded his 1979 interview. 
 
@@ -100,12 +100,12 @@ For a list of stories and novels written by R. A. Lafferty, see his [Works](/wor
 
 [^foster02]: Alan Dean Foster, Dedication, *Impossible Places*, 2002
 [^gaiman-wapo]: R.A. Lafferty obituary, *Washington Post*, April 4, 2002
-[^jabberwocky]: JABberwocky Literary Agency Inc., [Praise for R.A. Lafferty](http://awfulagent.com/jabclients/lafferty)
+[^jabberwocky]: JABberwocky Literary Agency Inc., [Praise for R.A. Lafferty](https://web.archive.org/web/20200813015847/http://awfulagent.com/jabclients/lafferty)
 [^cover-nine]: [Cover](http://books.google.com/books?id=Y_FoU_KMOmkC&printsec=backcover#v=onepage&q&f=false) blurb for *Nine Hundred Grandmothers*, 1970
 [^wikiquote]: Wikiquote, [R.A. Lafferty](http://en.wikiquote.org/wiki/R._A._Lafferty)
 [^intro-episodes]: Introduction to *Episodes of the Argo*, 1990
 [^intro-iron]: [Introduction](http://www.michaelswanwick.com/nonfic/duck.html) to *Iron Tears*, 1992
-[^uva-prize]: UVA Today, [Grad Student's Focus on Science Fiction Author Leads to Book-Collecting Prize](http://news.virginia.edu/node/18066?id=18066), April 12, 2012
+[^uva-prize]: UVA Today, [Grad Student's Focus on Science Fiction Author Leads to Book-Collecting Prize](https://web.archive.org/web/20141111115251/http://news.virginia.edu/node/18066?id=18066), April 12, 2012
 [^hou]: [Sortir du XXème siècle](https://translate.google.com/translate?hl=en&sl=fr&tl=en&u=https%3A%2F%2Fhouellebecqblog.wordpress.com%2Ftag%2Fr-a-lafferty%2F), Michel Houellebecq
 [^whitaker79]: Interview by Robert J. Whitaker, [At The Sleepy Sailor](http://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/), The Sons of the Sand, 1979
 [^chrysalis2]: [Introduction](http://antsofgodarequeerfish.blogspot.com/2012/02/one-of-his-eyes-is-laser-and-other-x.html) to *Quiz Ship Loose*, Chrysalis Volume 2, 1978

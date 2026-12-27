@@ -46,14 +46,14 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [amazon](http://www.amazon.com/Robert-Sheckley/e/B000APB2K2)
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22robert+sheckley%22 "64k results")
   * <span class="stitle">[Algis Budrys](http://en.wikipedia.org/wiki/Algis_Budrys "... was a Lithuanian-American science fiction author, editor, and critic.")</span> (2008)
-&middot; [interview](https://www.sfsite.com/08a/alg14.htm)
+&middot; [interview](https://web.archive.org/web/20250915033007/https://www.sfsite.com/08a/alg14.htm)
 &middot; [isfdb](http://www.isfdb.org/cgi-bin/ea.cgi?12)
 &middot; [sfe](http://www.sf-encyclopedia.com/entry/budrys_algis)
 &middot; [goodreads](http://www.goodreads.com/author/show/109116.Algis_Budrys)
 &middot; [amazon](http://www.amazon.com/Algis-Budrys/e/B000AP5OJ2)
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22algis+budrys%22 "44k results")
   * <span class="stitle">[Alfred Bester](http://en.wikipedia.org/wiki/Alfred_Bester "...was an American science fiction author, TV and radio scriptwriter, magazine editor and scripter for comic strips and comic books.")</span> (1987)
-&middot; [interview](http://www.challzine.net/25/25alfie.html)
+&middot; [interview](https://web.archive.org/web/20150627181234/http://www.challzine.net/25/25alfie.html)
 &middot; [isfdb](http://www.isfdb.org/cgi-bin/ea.cgi?6)
 &middot; [sfe](http://www.sf-encyclopedia.com/entry/bester_alfred)
 &middot; [goodreads](http://www.goodreads.com/author/show/10992.Alfred_Bester)
@@ -79,7 +79,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [isfdb](http://www.isfdb.org/cgi-bin/ea.cgi?Jorge%20Luis%20Borges)
 &middot; [goodreads](http://www.goodreads.com/author/show/500.Jorge_Luis_Borges)
 &middot; [amazon](http://www.amazon.com/Jorge-Luis-Borges/e/B000APW7C4)
-&middot; [di giovanni](http://www.digiovanni.co.uk/borges.htm)
+&middot; [di giovanni](https://web.archive.org/web/20220511014516/http://www.digiovanni.co.uk/borges.htm)
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22jorge+luis+borges%22 "33k results")
   * <span class="stitle">[Walter M. Miller, Jr.](http://en.wikipedia.org/wiki/Walter_M._Miller,_Jr. "...was an American science fiction writer... primarily known for A Canticle for Leibowitz, the only novel he published in his lifetime. Prior to its publication he was a prolific writer of short stories.")</span> (1996)
 &middot; [quotes](http://en.wikiquote.org/wiki/Walter_M._Miller,_Jr.)
@@ -100,7 +100,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [quotes](http://en.wikiquote.org/wiki/Italo_Calvino)
 &middot; [isfdb](http://www.isfdb.org/cgi-bin/ea.cgi?2367)
 &middot; [sfe](http://www.sf-encyclopedia.com/entry/calvino_italo)
-&middot; [fan](http://www.italo-calvino.com/)
+&middot; fan
 &middot; [goodreads](http://www.goodreads.com/author/show/155517.Italo_Calvino)
 &middot; [amazon](http://www.amazon.com/Italo-Calvino/e/B000APTNLC)
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22italo+calvino%22 "29k results")
@@ -114,7 +114,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22c.s.+lewis%22 "26k results")
   * <span class="stitle">[Howard Waldrop](http://en.wikipedia.org/wiki/Howard_Waldrop "...stories combine elements such as alternate history, American popular culture, the American South, old movies (and character actors), classical mythology, and rock 'n' roll music.")</span>
 &middot; [isfdb](http://www.isfdb.org/cgi-bin/ea.cgi?Howard%20Waldrop)
-&middot; [sff](https://www.sff.net/people/waldrop/)
+&middot; [sff](https://web.archive.org/web/20150108011119/http://www.sff.net/people/waldrop/)
 &middot; [sfe](http://www.sf-encyclopedia.com/entry/waldrop_howard)
 &middot; [goodreads](http://www.goodreads.com/author/show/113942.Howard_Waldrop)
 &middot; [amazon](http://www.amazon.com/Howard-Waldrop/e/B001HCYYMA)
@@ -170,7 +170,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22samuel+beckett%22 "16k results")
   * <span class="stitle">[Gabriel García Márquez](http://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez "...was a Colombian novelist, short-story writer, screenwriter and journalist... Considered one of the most significant authors of the 20th century, he was awarded the 1972 Neustadt International Prize for Literature and the 1982 Nobel Prize in Literature.")</span> (2014)
 &middot; [quotes](http://en.wikiquote.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez)
-&middot; [themodernword](http://www.themodernword.com/gabo/)
+&middot; [themodernword](https://web.archive.org/web/20150505084941/http://www.themodernword.com/gabo/)
 &middot; [sfe](http://sf-encyclopedia.uk/fe.php?nm=garcia_marquez_gabriel)
 &middot; [goodreads](http://www.goodreads.com/author/show/13450.Gabriel_Garc_a_M_rquez)
 &middot; [amazon](http://www.amazon.com/Gabriel-Garcia-Marquez/e/B000AQ1JWC)
@@ -210,7 +210,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22flannery+o'connor%22 "10k results")
   * <span class="stitle">[Flann O'Brien](http://en.wikipedia.org/wiki/Brian_O%27Nolan "Irish novelist, playwright and satirist, considered a major figure in twentieth century Irish literature... bizarre humour and modernist metafiction.")</span> (1966)
 &middot; [quotes](http://en.wikiquote.org/wiki/Brian_O%27Nolan)
-&middot; [scriptorium](http://www.themodernword.com/scriptorium/obrien.html)
+&middot; [scriptorium](https://web.archive.org/web/20140413201726/http://www.themodernword.com/scriptorium/obrien.html)
 &middot; [isfdb](http://www.isfdb.org/cgi-bin/ea.cgi?5056)
 &middot; [sfe](http://www.sf-encyclopedia.com/entry/obrien_flann)
 &middot; [goodreads](http://www.goodreads.com/author/show/15248.Flann_O_Brien)
@@ -246,7 +246,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [amazon](http://www.amazon.com/Don-Webb/e/B000APUMN0)
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22don+webb%22 "8k results")
   * <span class="stitle">[Georges Perec](http://en.wikipedia.org/wiki/Georges_Perec "French novelist, filmmaker, documentalist and essayist... his novels and essays abound with experimental word play, lists and attempts at classification... Perec is noted for his constrained writing...")</span> (1982) 
-&middot; [scriptorium](http://www.themodernword.com/scriptorium/perec.html)
+&middot; [scriptorium](https://web.archive.org/web/20150221224622/http://www.themodernword.com/scriptorium/perec.html)
 &middot; [organizing](http://www.huffingtonpost.com/2014/10/17/bookshelf-organize_n_5978192.html)
 &middot; [goodreads](http://www.goodreads.com/author/show/15923.Georges_Perec)
 &middot; [amazon](http://www.amazon.com/Georges-Perec/e/B000APSLFG)
@@ -327,38 +327,38 @@ and the list of [writers cited](../library/#writerscited) by R. A. Lafferty.
 
 ## Agents
 
-* [Jabberwocky](http://awfulagent.com/jabclients/lafferty)
+* [Jabberwocky](https://web.archive.org/web/20200813015847/http://awfulagent.com/jabclients/lafferty)
  &middot; [Estate Acquisition](http://ak-agency.myds.me/wordpress/wp-content/uploads/2014/06/JABberwocky-News.pdf) (2014)
-* [Locus Science Fiction Foundation](http://www.lsff.net/about-2/meet-lsff-board-members/) 
+* [Locus Science Fiction Foundation](https://web.archive.org/web/20190823164155/http://www.lsff.net/about-2/meet-lsff-board-members/) 
 * Lafferty Estate 
 &middot; [Andrew Ferguson](http://ralafferty.tumblr.com/post/55382042501/49-the-six-fingers-of-time) (2013) 
 &middot; [Bud Webster](http://www.blackgate.com/2011/05/29/estate-your-business-please/) (2011)
 &middot; [Eric Walker](http://www.sffworld.com/forums/showthread.php?30366-R-A-Lafferty-Rights-Available) (2011)
 * Virginia Kidd
 &middot; [Kirkus](https://www.kirkusreviews.com/features/clients-agent-virginia-kidd/) (2014) 
-&middot; [SFWA](http://www.sfwa.org/archive/news/kidd.htm) (2003) 
-&middot; [ZineWiki](http://zinewiki.com/Virginia_Kidd)
+&middot; [SFWA](https://web.archive.org/web/20150222014744/http://www.sfwa.org/archive/news/kidd.htm) (2003) 
+&middot; [ZineWiki](https://web.archive.org/web/20180210191524/http://zinewiki.com/Virginia_Kidd)
 
 ## Publishers {#publishers}
 
 * [Ace Books](http://en.wikipedia.org/wiki/Ace_Books)
 * Bryan Cholfin, [Broken Mirrors Press](http://www.isfdb.org/cgi-bin/publisher.cgi?788) &middot; [Evangelical Propaganda](https://web.archive.org/web/20011025123836/http://home.earthlink.net/~cranked/the_lafferty_page.htm) (2001) &middot;&nbsp;[The&nbsp;Best&nbsp;of&nbsp;CRANK!](http://www.avclub.com/review/bryan-cholfin-editor-ithe-best-of-cranki-6177)&nbsp;(2002)
 * [Centipede Press](http://www.centipedepress.com/sf/manmademodels.html) 
-&middot; [Discussion on Great SF&F](http://greatsfandf.com/forums/viewtopic.php?f=3&t=217&st=0&sk=t&sd=a) (2011-2014)
+&middot; [Discussion on Great SF&F](https://web.archive.org/web/20191021221605/http://greatsfandf.com/forums/viewtopic.php?f=3&t=217&st=0&sk=t&sd=a) (2011-2014)
 &middot; [Michael Swanwick](http://floggingbabel.blogspot.com/2014/01/a-few-words-about-most-wonderful-writer.html) (2014)
-* [Chris Drumm](http://www.isfdb.org/cgi-bin/publisher.cgi?938) &middot; [Notes on Lafferty Estate Sale](http://cdrumm.blogspot.com/2011/03/new-directions-lafferty-developments.html) (2011)
+* [Chris Drumm](http://www.isfdb.org/cgi-bin/publisher.cgi?938) &middot; [Notes on Lafferty Estate Sale](https://web.archive.org/web/20231123025218/http://cdrumm.blogspot.com/2011/03/new-directions-lafferty-developments.html) (2011)
 * Dan Knight, [United Mythologies Press](http://www.isfdb.org/cgi-bin/publisher.cgi?454) 
 &middot; [Fellowship](http://hieronymopolis.wordpress.com/2012/03/11/dan-knights-introduction-to-the-first-issue-of-his-short-lived-extremely-scarce-and-very-awesome-magazine-in-tribute-to-r-a-lafferty-the-boomer-flats-gazette/) (1991)
 &middot; [Catalog](/archive/1992/ump-usenet.txt) (1992)
 * Greg Ketter, [Corroboree Press](http://www.isfdb.org/cgi-bin/publisher.cgi?1544)
-* [John Betancourt](https://www.sfsite.com/10b/jb138.htm), [Wildside Press](http://www.isfdb.org/cgi-bin/publisher.cgi?140) &middot; [Michael Swanwick](http://www.michaelswanwick.com/auth/squalidansw.html)
+* [John Betancourt](https://web.archive.org/web/20250327105410/https://www.sfsite.com/10b/jb138.htm), [Wildside Press](http://www.isfdb.org/cgi-bin/publisher.cgi?140) &middot; [Michael Swanwick](http://www.michaelswanwick.com/auth/squalidansw.html)
 * [Rick Norwood](http://en.wikipedia.org/wiki/Rick_Norwood), [Manuscript Press](http://www.isfdb.org/cgi-bin/pl.cgi?264119)
 * Steve Pasechnick, [Edgewood Press](http://www.isfdb.org/cgi-bin/pl.cgi?18567)
 * University of Oklahoma [Press](http://en.wikipedia.org/wiki/University_of_Oklahoma_Press)
 
 ## Illustrators {#illustrators}
   * [The Art of Leo and Diane Dillon](http://leo-and-diane-dillon.blogspot.com/search/label/R.A.%20Lafferty) &middot; [Locus interview](http://www.locusmag.com/2000/Issues/04/Dillons.html) (2000)
-  * [Vaughn Bode for Space Chantey](http://thegoldenagesite.blogspot.com/2012/05/vaughn-bode-space-chantey-by-r.html) &middot; [Vaughn Bode Digital Archives](http://www.junkwaffel.com/)
+  * [Vaughn Bode for Space Chantey](https://web.archive.org/web/20151026014241/http://thegoldenagesite.blogspot.com/2012/05/vaughn-bode-space-chantey-by-r.html) &middot; Vaughn Bode Digital Archives
   * [Through Elegant Eyes](http://www.mulle-kybernetik.com/RAL/elegant.html), Corroboree Press
   * [Eurema's Dam](http://joribolton.tumblr.com/post/19759288280/albert-an-illustration-for-r-a-laffertys), Jori Bolton
 

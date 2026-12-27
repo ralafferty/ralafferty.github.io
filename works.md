@@ -8,7 +8,7 @@ weight: 5
 redirect_from: "/writing/"
 ---
 
-<a href="http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete">
+<a href="https://web.archive.org/web/20141109083154/http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete">
   <img hspace="30" align="right" title="Lafferty's Door - This Land Press - 2014" src="{{ site.baseurl }}/images/lafferty-door-small.png"> 
 </a>
 
@@ -22,7 +22,7 @@ redirect_from: "/writing/"
  [Dutch](http://www.deboekenplank.nl/naslag/aut/l/lafferty_r.htm)
   &middot; [French](http://www.noosfere.org/icarus/livres/auteur.asp?NumAuteur=311)
   &middot; [German](http://de.wikipedia.org/wiki/Raphael_Aloysius_Lafferty#Werke_.28deutsch.29)
-  &middot; [Japanese](http://hc2.seikyou.ne.jp/home/DrBr/RAL/RALjap.html)
+  &middot; [Japanese](https://web.archive.org/web/20211208054437/http://hc2.seikyou.ne.jp/home/DrBr/RAL/RALjap.html)
   &middot; [Spanish](http://es.wikipedia.org/wiki/R._A._Lafferty#Bibliograf.C3.ADa_en_castellano)
 * <span class="stitle">United Mythologies</span>: [Catalog](/archive/1992/ump-usenet.txt) (1992)
 * <span class="stitle">Unpublished</span>:
@@ -30,7 +30,7 @@ redirect_from: "/writing/"
   &middot;&nbsp;[buy article](http://www.nyrsf.com/2012/01/)
 * [Encyclopedia of Science Fiction](http://www.sf-encyclopedia.com/entry/lafferty_r_a) &middot; [40 Covers](http://sf-encyclopedia.co.uk/gallery.php?link=lafferty_r_a)
 * [Encyclopedia of Fantasy](http://sf-encyclopedia.co.uk/fe.php?nm=lafferty_r_a), Neil Gaiman (1997)
-* Covers, Kenji Matsuzaki: [page I](http://hc2.seikyou.ne.jp/home/DrBr/RAL/cover/covers.html) &middot; [page II](http://hc2.seikyou.ne.jp/home/DrBr/RAL/cover/coversA.html) &middot; [page III](http://hc2.seikyou.ne.jp/home/DrBr/RAL/cover/coversM.html) 
+* Covers, Kenji Matsuzaki: [page I](https://web.archive.org/web/20211004004914/http://hc2.seikyou.ne.jp/home/DrBr/RAL/cover/covers.html) &middot; [page II](https://web.archive.org/web/20210514103721/http://hc2.seikyou.ne.jp/home/DrBr/RAL/cover/coversA.html) &middot; [page III](https://web.archive.org/web/20210514093840/http://hc2.seikyou.ne.jp/home/DrBr/RAL/cover/coversM.html) 
 * [Wikiquote](http://en.wikiquote.org/wiki/R._A._Lafferty) &middot; [Wikipedia](https://en.wikipedia.org/wiki/R._A._Lafferty) &middot; [TV Tropes](http://tvtropes.org/pmwiki/pmwiki.php/Creator/RALafferty)
 
 
@@ -68,7 +68,7 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
   ---&nbsp;*1984&nbsp;Locus&nbsp;15<sup>th</sup>* 
 * <span class="btitle">Iron Tears</span>
   &middot; [Don Webb](https://groups.google.com/forum/#!topic/rec.arts.sf.reviews/rnfAKdj_XWQ) (1993)
-  &middot; [Roelof Goudriaan](http://greatsfandf.com/AUTHORS/LAFFERTY/albedoLafferty.html) (1993)
+  &middot; [Roelof Goudriaan](https://web.archive.org/web/20170409083836/http://greatsfandf.com/AUTHORS/LAFFERTY/albedoLafferty.html) (1993)
   &middot;&nbsp;[goodreads](http://www.goodreads.com/book/show/1292074.Iron_Tears#other_reviews "1 review")
   &middot;&nbsp;[amazon](http://www.amazon.com/Iron-Tears-R-A-Lafferty/product-reviews/096290662X/ref=cm_cr_pr_top_helpful?ie=UTF8&showViewpoints=0&sortBy=byRankDescending "3 reviews") 
   &middot;&nbsp;[used](http://used.addall.com/SuperRare/submitRare.cgi?author=r.a.+lafferty&title=iron+tears) 
@@ -88,7 +88,7 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
   &middot;&nbsp;[isfdb](http://www.isfdb.org/cgi-bin/pl.cgi?19864)
 * <span class="btitle">[Nine Hundred Grandmothers](/works/collections/nine-hundred-grandmothers)</span>
   &middot; [Ted Gioia](http://conceptualfiction.com/nine_hundred_grandmothers.html) (2014)
-  &middot;&nbsp;[Jed Hartman](http://www.sfsignal.com/archives/2010/06/mind_meld_what_single-author_short_fiction_collections_should_be_in_every_fans_library_2/#more-44295) (2010)
+  &middot;&nbsp;[Jed Hartman](https://web.archive.org/web/20220925164153/http://www.sfsignal.com/archives/2010/06/mind_meld_what_single-author_short_fiction_collections_should_be_in_every_fans_library_2/#more-44295) (2010)
   &middot;&nbsp;[Bill Hader](http://artsbeat.blogs.nytimes.com/2008/01/31/its-so-incredibly-tulsa-bill-haders-book-picks/?_php=true&_type=blogs&_r=0) (2008)
   &middot;&nbsp;[Ann&nbsp;Cecil](http://www.cs.cmu.edu/afs/cs/usr/roboman/www/sigma/review/900grannies.html) (2007)
   &middot;&nbsp;[goodreads](http://www.goodreads.com/book/show/492773.Nine_Hundred_Grandmothers#other_reviews "27 reviews")
@@ -110,7 +110,7 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
   &middot;&nbsp;[Stephen Case](http://stephenrcase.wordpress.com/2014/11/18/strange-doings/) (2014)
   &middot;&nbsp;[Bill Crider](http://billcrider.blogspot.com/2014/10/ffb-r-lafferty-strange-doings.html) (2014)
   &middot;&nbsp;[Vintage45](http://vintage45.wordpress.com/2010/09/20/strange-doings-r-a-lafferty/) (2010)
-  &middot;&nbsp;[Elizabeth Bear](http://www.sfsignal.com/archives/2010/06/mind_meld_what_single-author_short_fiction_collections_should_be_in_every_fans_library_2/) (2010)
+  &middot;&nbsp;[Elizabeth Bear](https://web.archive.org/web/20220925164153/http://www.sfsignal.com/archives/2010/06/mind_meld_what_single-author_short_fiction_collections_should_be_in_every_fans_library_2/) (2010)
   &middot;&nbsp;[Kirkus](https://www.kirkusreviews.com/book-reviews/r-a-lafferty-2/strange-doings/) (1972)
   &middot;&nbsp;[goodreads](http://www.goodreads.com/book/show/721785.Strange_Doings#other_reviews "3 reviews")
   &middot;&nbsp;[amazon](http://www.amazon.com/Strange-Doings-R-A-Lafferty/dp/0879970502 "1 review")
@@ -178,14 +178,14 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
   &middot;&nbsp;[used](http://used.addall.com/SuperRare/submitRare.cgi?author=r.a.+lafferty&title=the+fall+of+rome)
 &middot;&nbsp;[library](http://www.worldcat.org/title/fall-of-rome/oclc/000164581)
 * <span class="btitle">The Flame is Green</span>
-  &middot; [John J Reilly](http://www.benespen.com/storage/the-long-view/tfig.html) (2003)
+  &middot; [John J Reilly](https://web.archive.org/web/20190825030525/http://www.benespen.com/storage/the-long-view/tfig.html) (2003)
   &middot; [goodreads](http://www.goodreads.com/book/show/4738947-the-flame-is-green#other_reviews "no reviews as of 2014-10-15")
   &middot; [amazon](http://www.amazon.com/flame-green-R-Lafferty/product-reviews/0802703461/ref=sr_1_2_cm_cr_acr_txt?ie=UTF8&showViewpoints=1 "2 reviews")
   &middot;&nbsp;[used](http://used.addall.com/SuperRare/submitRare.cgi?author=r.a.+lafferty&title=the+flame+is+green)
   &middot;&nbsp;[library](http://www.worldcat.org/title/flame-is-green/oclc/000132073)
 * <span class="btitle">Sindbad: The 13th Voyage</span>
   &middot; [trawlerman](http://failingevenbetter.blogspot.com/2014/10/this-great-redemptive-recoil.html) (2014)
-  &middot;&nbsp;[Arthur B](http://ferretbrain.com/articles/article-264) (2008)
+  &middot;&nbsp;[Arthur B](https://web.archive.org/web/20190430040333/http://ferretbrain.com/articles/article-264) (2008)
   &middot;&nbsp;[goodreads](http://www.goodreads.com/book/show/2412553.Sindbad#other_reviews "2 reviews")
   &middot;&nbsp;[amazon](http://www.amazon.com/Sindbad-Thirteenth-Voyage-R-Lafferty/product-reviews/0962382418/ref=sr_1_1_cm_cr_acr_txt?ie=UTF8&showViewpoints=1 "1 review")
   &middot;&nbsp;[used](http://used.addall.com/SuperRare/submitRare.cgi?author=r.a.+lafferty&title=sindbad)
@@ -228,7 +228,7 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
 * [AddAll](http://used.addall.com/), international metasearch:  Amazon, Abe, Biblio, Alibris, Powells & more
 * [Amazon](http://www.amazon.com/s/ref=la_B004LPUKIW_B004LPUKIW_sr?rh=i%3Abooks&field-author=R.A+Lafferty&sort=relevance&ie=UTF8&qid=1413013006)
   &middot; [eBay](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR11.TRC1.A0.H0.Xr.a.+lafferty&_nkw=r.a.+lafferty&_sacat=0)
- &middot; [Half.com](http://search.half.ebay.com/r-a-lafferty_W0QQ_trksidZp3030Q2em1446Q2el2686QQqueryZrQ2eaQ2eQ20laffertyQQmZbooks)
+ &middot; Half.com
 * Indie: [Antiqbook](http://www.antiqbook.com/search.php?action=search&&author=r.+a.+lafferty&page_num=1&sort_order=usd_price&sort_type=desc&submit=Sort+now)
   &middot; [b. brown & Associates](http://www.bbrownandassoc.net/?&keyword=lafferty&searchby=author&page=shop%2Fbrowse&fsb=1&Search=Search)
   &middot; [Cold Tonnage (UK)](http://www.coldtonnage.com/?CLSN_3127=14130129523127d347f7707db112357e&keyword=lafferty&searchby=author&page=shop%2Fbrowse&fsb=1&Search=Search)
@@ -238,8 +238,8 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
  &middot; [HPB](http://www.hpbmarketplace.com/search/books/author/R.-A.-Lafferty)
  &middot; [L.W. Currey](http://www.lwcurrey.com/advSearchResults.php?action=search&orderBy=relevance&keywordsField=lafferty)
  &middot; [MyUnicorn](http://www.myunicorn.com/cgi-bin/bookstore.cgi?ACTION=ENTER&ORDER_ID=!ORDERID!&thispage=page001.html)
- &middot; [TomFolio Indie](http://www.tomfolio.com/SearchResults.asp?Title=&Aut=lafferty&Pub=&Key=&ISBN=&Att=&BID=0&PriceH=&PriceL=&SDate=0&memid=&catid=&subid=&Con=True&QkSrch=0&TightSrch=1&Ord=&page=1)
- &middot; [Tulsa Books](http://www.tulsabooksinc.com/?CLSN_2673=14155436112673bf50f2334359056340&keyword=r.a.+lafferty&searchby=author&page=shop%2Fbrowse&fsb=1&Search=Search)
+ &middot; TomFolio Indie
+ &middot; Tulsa Books
  &middot; [WhiteUnicornBooks](http://www.whiteunicornbooks.com/?&keyword=lafferty&searchby=author&page=shop%2Fbrowse&fsb=1&Search=Search)
  &middot; [Ziesings](http://www.ziesings.com/advSearchResults.php?action=search&pageName=Search&category_id=0&authorField=&titleField=&orderBy=relevance&keywordsField=lafferty)
 
@@ -258,10 +258,10 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
 <a href="http://www.torontopubliclibrary.ca/search.jsp?N=38532&Ntt=r.+a.+lafferty">Merril Collection of Science Fiction</a>, <a href="http://www.torontopubliclibrary.ca/merril/">Toronto, Canada</a>
 </li>
 <li><i class="fa fa-bank"></i> &nbsp;
-<a href="http://www.utulsa.edu/mcfarlin/speccoll/collections/lafferty">McFarlin Research Library</a>, University of Tulsa, Oklahoma, USA
+<a href="https://web.archive.org/web/20100527183022/http://www.utulsa.edu/mcfarlin/speccoll/collections/lafferty/index.htm">McFarlin Research Library</a>, University of Tulsa, Oklahoma, USA
 </li>
 <li><i class="fa fa-bank"></i> &nbsp;
-<a href="http://catalog.loc.gov/vwebv/search?searchArg=r.a.+lafferty&searchCode=GKEY^*&searchType=0&recCount=25&sk=en_US"> Library of Congress</a>, Washington, DC, USA
+ Library of Congress, Washington, DC, USA
 </li>
 </ul>
 
