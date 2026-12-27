@@ -118,9 +118,9 @@ layout: default
 			{% for collection in site.data.collections.collections %}
 				{% if item.id == collection.id  %}
 					{% if collection.url %}
-							<a href="{{ site.baseurl }}/works/collections/{{ collection.url }}/"><img hspace="5" vspace="7" width="100px" src="{{ site.baseurl }}/images/covers/{{ collection.img }}"><img></a>
+							<a href="{{ site.baseurl }}/works/collections/{{ collection.url }}/"><img hspace="5" vspace="7" width="100px" src="{{ site.baseurl }}/images/covers/{{ collection.img }}"></a>
 					{% else %}
-							<a href="{{ collection.isfdb }}"><img hspace="5" vspace="7" width="100px" src="{{ site.baseurl }}/images/covers/{{ collection.img }}"><img></a>
+							<a href="{{ collection.isfdb }}"><img hspace="5" vspace="7" width="100px" src="{{ site.baseurl }}/images/covers/{{ collection.img }}"></a>
 					{% endif %}
 				{% break %}
 				{% endif %}

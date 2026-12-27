@@ -43,7 +43,7 @@ redirect_from: "/writing/"
 
 ## Collections {#collections}
 
-This is a partial and in-progress list, a complete list is available at [isfdb](https://www.isfdb.org/cgi-bin/ea.cgi?36).
+This is a partial and in-progress list; a complete list is available at [isfdb](https://www.isfdb.org/cgi-bin/ea.cgi?36).
 
 * <span class="btitle">Centipede Vol 1: The Man Who Made Models</span>
   &middot;&nbsp;[publisher](https://www.centipedepress.com/sf/manmademodels.html)
@@ -129,7 +129,7 @@ This is a partial and in-progress list, a complete list is available at [isfdb](
 
 ## Novels {#novels}
 
-This is a partial and in-progress list, a complete list is available at [isfdb](https://www.isfdb.org/cgi-bin/ea.cgi?36).
+This is a partial and in-progress list; a complete list is available at [isfdb](https://www.isfdb.org/cgi-bin/ea.cgi?36).
 
 * <span class="btitle">[Annals of Klepsis](/works/novels/annals-of-klepsis)</span>
 * <span class="btitle">Archipelago</span>

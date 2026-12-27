@@ -271,7 +271,7 @@ These writers were selected for uniqueness or similarity in style or theme to La
 &middot; [goodreads](https://www.goodreads.com/author/show/1221698.Neil_Gaiman)
 &middot; [amazon](https://www.amazon.com/Neil-Gaiman/e/B000AQ01G2)
 &middot; [compare](https://www.google.com/search?q=%22r.a.+lafferty%22+%22neil+gaiman%22 "6k results")
-  * <span class="stitle">[Donald Bartheleme](https://en.wikipedia.org/wiki/Donald_Barthelme " American author known for his playful, postmodernist style of short fiction.")</span> (1989)
+  * <span class="stitle">[Donald Barthelme](https://en.wikipedia.org/wiki/Donald_Barthelme " American author known for his playful, postmodernist style of short fiction.")</span> (1989)
 &middot; [quotes](https://en.wikiquote.org/wiki/Donald_Barthelme)
 &middot; [isfdb](https://www.isfdb.org/cgi-bin/ea.cgi?1543)
 &middot; [sfe](https://www.sf-encyclopedia.com/entry/barthelme_donald)

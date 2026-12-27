@@ -35,7 +35,7 @@
 			{ 	"id":"sh", 	"title":"secrethistory", 		"detail":""	},
 			{ 	"id":"sr", 	"title":"secretresistance", 	"detail":""	},
 			{ 	"id":"ss", 	"title":"secretsocieties", 	"detail":"... and Secret Places"	},
-			{ 	"id":"is", 	"title":"spacetravel","		detail":"Earth's long-term interaction with other planets, aliens and space-faring" },
+			{ 	"id":"is", 	"title":"spacetravel", "detail":"Earth's long-term interaction with other planets, aliens and space-faring" },
 			{ 	"id":"sb", 	"title":"spatialbending",		"detail":"trans/para-physics with size, volume, location, motion, etc." },
 			{ 	"id":"gc", 	"title":"strangechildren", 	"detail":""	},
 			{ 	"id":"tb", 	"title":"temporalbending",		"detail":"accelerated, decelerated, big bang, eons, etc." },
