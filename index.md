@@ -38,7 +38,7 @@ In a 1979 interview, R. A. Lafferty [told](https://hieronymopolis.wordpress.com/
 > "You seem to posit a real world, but that is doubtful.  There isn't any reality except the various consensus realities.  And no two persons belong to quite the same consensus.  So the world that a person lives in is largely a world that he has fictionized, whether he is a fictioner by trade or not.  Whatever frustrations we find in the cantankerous combo-world is partly from our own inability to shape things just the way we want to.
 >
 > [Pax](https://www.wordnik.com/words/pax "Latin"), 
-> [paz](https://en.wiktionary.org/wiki/paz#Portuguese "Portugese, Spanish"),
+> [paz](https://en.wiktionary.org/wiki/paz#Portuguese "Portuguese, Spanish"),
 > [peace](https://www.columbia.edu/~fdc/pace/ "English"), 
 > [iri'ni](https://en.wikipedia.org/wiki/Irene_%28given_name%29 "Greek"), 
 > [salaam](https://en.wikipedia.org/wiki/Salaam "Arabic"), 

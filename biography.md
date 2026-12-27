@@ -49,7 +49,7 @@ redirect_from: /tributes/
 * 2001, [Evangelical Propaganda](https://web.archive.org/web/20011025123836/http://home.earthlink.net/~cranked/the_lafferty_page.htm), Bryan Cholfin
 * 1998, [Ray's "office"](https://web.archive.org/web/20050828204624/http://www.keithpurtell.com/kthings/body_lafferty.htm), Keith Purtell
 * 1992, [The Pleasure of Reading R. A. Lafferty](https://efanzines.com/SFC/ScratchPad/scrat023.pdf) (pdf), Elaine Cochrane
-* 1979, [A Reader's Guide to Science Fiction](https://antsofgodarequeerfish.blogspot.com/2011/08/readers-guide-to-science-fiction-on-r.html), Baird Searles et. al
+* 1979, [A Reader's Guide to Science Fiction](https://antsofgodarequeerfish.blogspot.com/2011/08/readers-guide-to-science-fiction-on-r.html), Baird Searles et al.
 
 ## Criticism {#criticism}
 
@@ -76,7 +76,7 @@ redirect_from: /tributes/
 * [1990](https://www.isfdb.org/cgi-bin/pl.cgi?304652),
 D. Schweitzer & R.J. Whitaker, *Cranky Old Man from Tulsa* 
 * [1987](https://www.locusmag.com/index/t150.htm#A8865), Ron Wolfe, "Counting Grandmothers", *American Fantasy*
-* 1983, Darrel Schweitzer
+* 1983, Darrell Schweitzer
 &middot; [excerpt](https://hieronymopolis.wordpress.com/2010/12/09/r-a-lafferty-on-secular-liberalism-the-religion-that-is-not-called-a-religion/) 
 &middot; [preview](https://books.google.com/books?id=RHZ_CEPVucgC&pg=PA72&dq=darrell+schweitzer+%22r.a.+lafferty%22&hl=en&sa=X&ei=0QVBVL3tFOmPsQTuhIB4&ved=0CCUQuwUwAQ#v=onepage&q=darrell%20schweitzer%20%22r.a.%20lafferty%22&f=false)
 * 1979, Robert J. Whitaker, [*At The Sleepy Sailor*](https://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/) 

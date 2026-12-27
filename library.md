@@ -106,7 +106,7 @@ It appears that no inventory was taken of Lafferty's personal library before it 
   </td>
 <td markdown="1">
 
-#### *The Decline of the West*, by Oswald Spangler, 1922 
+#### *The Decline of the West*, by Oswald Spengler, 1922 
 
 > "... don't forget the strange work ... by the strange genius Oswald Spengler.  Once you have read that, everything in the world has a different color to it." ---R.A.L.&nbsp;[^anderson93]
 
