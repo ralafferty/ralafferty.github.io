@@ -21,7 +21,7 @@ redirect_from: "/readers/"
 </a>
 
 * Facebook: group, [East of Laughter](https://www.facebook.com/groups/eastoflaughter/) &middot; page, [ralaffertyfans](https://www.facebook.com/ralaffertyfans) &middot;&nbsp;fanzine,&nbsp;[Feast of Laughter](https://www.feastoflaughter.org)
-* Blogs: [index of posts](/blogs) (2006 to 2015)
+* Blogs: [index of posts](/blogs) ({{ site.data.blog.entries.last.date | slice: 0, 4 }} to {{ site.data.blog.entries.first.date | slice: 0, 4 }})
 * Twitter: search, [R.A. Lafferty](https://twitter.com/search?q=r.a.%20lafferty&src=typd) &middot; [#RALafferty](https://twitter.com/hashtag/RALafferty?src=hash) &middot; quotes,&nbsp;[@RALaffertyTweet](https://twitter.com/RALaffertyTweet)
 * Forums: [Mulle Kybernetik](https://www.mulle-kybernetik.com/RAL/messageboard/viewforum.php?f=1) &middot; [Vault of Evil](https://vaultofevil.proboards.com/thread/4740/lafferty) &middot;&nbsp;[Forum&nbsp;Romanum](https://5622.forumromanum.com/member/forum/forum.php?action=std_tindex&USER=user_5622&onsearch=1&threadid=2)&nbsp;(2003)
 * Disqus: [John Ellison](https://disqus.com/home/user/johnellison)
@@ -98,7 +98,7 @@ redirect_from: "/readers/"
   <img hspace="30" align="right" src="{{ site.baseurl }}/images/bruggehoofd_1971.jpg" title="de boekenplank" vspace="5">
 </a>
 
-* ####Dutch
+* #### Dutch
   * Bibliography: [de boekenplank](https://www.deboekenplank.nl/naslag/aut/l/lafferty_r.htm) [&nbsp; &delta; &nbsp;](https://translate.google.com/translate?hl=en&sl=nl&u=http://www.deboekenplank.nl/naslag/aut/l/lafferty_r.htm&prev=/search%3Fq%3Dra%2Blafferty%26lr%3Dlang_nl%26hl%3Den%26as_qdr%3Dall%26tbs%3Dlr:lang_1nl) --- &nbsp; [wikipedia](https://nl.wikipedia.org/wiki/R.A._Lafferty) [&nbsp; &delta; &nbsp;](https://translate.google.com/translate?sl=nl&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Fnl.wikipedia.org%2Fwiki%2FR.A._Lafferty&edit-text=)
 <br><br><br><br>
 * #### French
@@ -119,7 +119,7 @@ redirect_from: "/readers/"
   * [S―Fマガジン２０１４年１２月号 &mdash; Lafferty Centennial](https://web.archive.org/web/20141102015959/http://hayakawa-online.co.jp/product/books/721412.html)
 [&nbsp; &delta; &nbsp;](https://translate.google.com/translate?sl=ja&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Fhayakawa-online.co.jp%2Fproduct%2Fbooks%2F721412.html&edit-text=)
 
-* #### Portugese
+* #### Portuguese
   * [wikipedia](https://pt.wikipedia.org/wiki/R._A._Lafferty)
   * [Mundo Fantasmo](https://mundofantasmo.blogspot.com.br/search/label/R.%20A.%20Lafferty), Braulio Tavares
 [&nbsp; &delta; &nbsp;](https://translate.google.com/translate?sl=pt&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Fmundofantasmo.blogspot.com.br%2Fsearch%2Flabel%2FR.%2520A.%2520Lafferty&edit-text=)
