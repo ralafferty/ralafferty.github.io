@@ -1,1339 +1,2125 @@
 {
   "entries": [
 {
-	"link":"http://apbsal.blogspot.com/2015/01/seven-day-terror-by-r-lafferty.html",
+	"link":"https://bernardus66.substack.com/p/a-holy-fool-in-the-interior-castle",
+	"title":"A Holy Fool in the Interior Castle: Christian Folly and Spanish Mysticism in R. A. Lafferty’s Fourth Mansions",
+	"author":"Bernard Clairvaux",
+	"image":"/images/avatars/bernardus66.png",
+	"date":"2026-01-31"
+},
+{
+	"link":"https://bernardus66.substack.com/p/ra-lafferty-and-gk-chesterton-seeing",
+	"title":"R.A. Lafferty and G.K. Chesterton: Seeing “Through Other Eyes” into “The Weirdest World”",
+	"author":"Bernard Clairvaux",
+	"image":"/images/avatars/bernardus66.png",
+	"date":"2026-01-10"
+},
+{
+	"link":"https://aaronirber.substack.com/p/the-books-i-read-in-2025-8a1",
+	"title":"The Books I Read in 2025",
+	"author":"Aaron Irber",
+	"image":"/images/avatars/aaronirber.jpg",
+	"date":"2026-01-02"
+},
+{
+	"link":"https://eclectictheist.wordpress.com/2025/11/11/nebulas-1971/",
+	"title":"My Read-Through of the Nebulas: 1971",
+	"author":"Eclectic Theist",
+	"image":"/images/avatars/eclectictheist.png",
+	"date":"2025-11-11"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2025/08/03/its-lafferty-time-again/",
+	"title":"IT’S LAFFERTY TIME AGAIN!",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2025-08-03"
+},
+{
+	"link":"https://www.shortsf.com/reviews/orbit2",
+	"title":"Orbit 2. edited by Damon Knight. 1967",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2025-07-22"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2025/03/02/still-on-a-lafferty-site/",
+	"title":"Still on a Lafferty Site",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2025-03-02"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2025/01/04/a-week-into-kindle-scribe/",
+	"title":"A Week Into Kindle Scribe",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2025-01-04"
+},
+{
+	"link":"https://www.shortsf.com/reviews/dangerousvisions",
+	"title":"Dangerous Visions. edited by Harlan Ellison. 1967",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2024-07-17"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2024/01/introduction-to-fourth-mansions.html",
+	"title":"Introduction to Fourth Mansions",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2024-01-08"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2023/04/30/r-a-lafferty-mad-man/",
+	"title":"R.A. Lafferty Mad Man!",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2023-04-30"
+},
+{
+	"link":"https://www.shortsf.com/reviews/timegates-edited-by-jack-dann-and-gardner-dozois-1997",
+	"title":"Timegates. edited by Jack Dann and Gardner Dozois. 1997",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2023-03-04"
+},
+{
+	"link":"https://www.shortsf.com/reviews/strange gifts",
+	"title":"Strange Gifts. edited by Robert Silverberg. 1975",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2022-08-29"
+},
+{
+	"link":"https://www.shortsf.com/reviews/daw1974",
+	"title":"The 1974 Annual World's Best SF. edited by Donald A. Wollheim",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2022-08-02"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/685639952351068160",
+	"title":"Did he enjoy the works of Avram Davidson and the works of Charles Williams?",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2022-05-29"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/682201549673529344",
+	"title":"Lafferty in Debonair",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2022-04-21"
+},
+{
+	"link":"https://www.shortsf.com/reviews/bigbooksf",
+	"title":"The Big Book of Science Fiction. edited by Ann and Jeff Vandermeer. 2016",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2022-03-01"
+},
+{
+	"link":"https://www.shortsf.com/reviews/aliens",
+	"title":"Aliens! edited by Gardner R Dozois & Jack M Dann. 1980",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2022-01-13"
+},
+{
+	"link":"https://www.shortsf.com/reviews/mutants",
+	"title":"Mutants. edited by Robert Silverberg. 1974",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2021-12-13"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2021/08/waking-to-mountains.html",
+	"title":"Waking to Mountains",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2021-08-24"
+},
+{
+	"link":"https://www.shortsf.com/reviews/dozois1986",
+	"title":"The Year's Best Science Fiction: Third Annual Collection. edited by Gardner Dozois. 1986",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2021-08-24"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/650708035543662592",
+	"title":"85. Among the Hairy Earthmen",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2021-05-09"
+},
+{
+	"link":"https://www.shortsf.com/reviews/1968wollheim",
+	"title":"World's Best Science Fiction 1968. edited by Donald A. Wollheim and Terry Carr",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2021-04-28"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2021/03/13/lafferty-time/",
+	"title":"Lafferty Time!",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2021-03-14"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/635500849164107776",
+	"title":"84. Seven Story Dream",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-11-22"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/634920180467826688",
+	"title":"83. Once on Aranea",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-11-16"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/634174514927927296",
+	"title":"82. All But the Words",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-11-07"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/633651203777167360",
+	"title":"81.5 Dotty",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-11-02"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/633529381222039552",
+	"title":"81.4 Dotty",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-10-31"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/630999367771357184",
+	"title":"81.3 Dotty",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-10-03"
+},
+{
+	"link":"https://www.shortsf.com/reviews/galaxy30yrs",
+	"title":"Galaxy: Thirty Years of Innovative Science Fiction. edited by Frederik Pohl, Martin H Greenberg, and Joseph D Olander. 1980",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2020-10-03"
+},
+{
+	"link":"https://www.shortsf.com/reviews/wbsf67",
+	"title":"World's Best Science Fiction 1967. Edited by Donald A Wollheim and Terry Carr",
+	"author":"Austin Beeman",
+	"image":"/images/avatars/grey-avatar.jpg",
+	"date":"2020-09-26"
+},
+{
+	"link":"https://eclectictheist.wordpress.com/2020/09/22/hugos-1969/",
+	"title":"My Read-Through of the Hugos: 1969",
+	"author":"Eclectic Theist",
+	"image":"/images/avatars/eclectictheist.png",
+	"date":"2020-09-22"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/620933924058710016",
+	"title":"81.2 Dotty",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-06-14"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/619335245666320384",
+	"title":"Dotty 81.0",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-05-28"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/619031622355943424",
+	"title":"81.1 Dotty",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2020-05-24"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2020/04/12/reading-priorities/",
+	"title":"Reading Priorities",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2020-04-12"
+},
+{
+	"link":"https://eclectictheist.wordpress.com/2020/01/07/vintage-sci-fi-month-past-master-by-r-a-lafferty/",
+	"title":"Vintage Sci-Fi Month: “Past Master” by R.A. Lafferty",
+	"author":"Eclectic Theist",
+	"image":"/images/avatars/eclectictheist.png",
+	"date":"2020-01-07"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/189794941687",
+	"title":"A Lafferty Christmas Poem",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2019-12-21"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2019/12/more-thoughts-on-fall-of-rome.html",
+	"title":"More Thoughts on The Fall of Rome",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2019-12-03"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2019/11/the-deeper-we-go-or-oh-what-tangled-www.html",
+	"title":"The Deeper We Go, or Oh What a Tangled WWW we Read, or More Links than a Sausage Factory",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2019-11-15"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2019/10/20/a-few-lafferty-quotes/",
+	"title":"A Few Lafferty Quotes",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2019-10-20"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2019/09/why-fourth-mansions.html",
+	"title":"Why Fourth Mansions?",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2019-09-19"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/186927901727",
+	"title":"80.11 Archipelago (end)",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2019-08-11"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/186525774447",
+	"title":"80.10 Archipelago",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2019-07-24"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/185650867847",
+	"title":"Brief break in Archipelago (no, really) for a news bulletin:...",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2019-06-17"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/185536535172",
+	"title":"80.9 Archipelago",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2019-06-12"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2019/04/last-post-to-eol.html",
+	"title":"Last post to EoL",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2019-04-29"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2019/04/its-part-of-science-fiction.html",
+	"title":"\"it's part of science fiction\"",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2019-04-11"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2019/04/a-tall-jail-break-in-scotland.html",
+	"title":"A Tall Jail-Break in Scotland",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2019-04-03"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2019/03/glimpse-of-thesis-bibliography.html",
+	"title":"Glimpse of the Thesis Bibliography",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2019-03-19"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/180977875367",
+	"title":"80.8 Archipelago",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2018-12-10"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2018/10/gardner-dozois-introduces-slow-tuesday.html",
+	"title":"Gardner Dozois introduces \"Slow Tuesday Night\"",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2018-10-15"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2018/09/how-i-discovered-fourth-mansions.html",
+	"title":"How I Discovered Fourth Mansions",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2018-09-30"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/176258407952",
+	"title":"80.7 Archipelago",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2018-07-25"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2018/07/all-pieces-of-lafferty-dissertation-ad.html",
+	"title":"All Pieces of a Lafferty Dissertation: Ad Hoc Update On the PhD (sort of)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2018-07-15"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2018/05/14/current-reading/",
+	"title":"Current Reading",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2018-05-15"
+},
+{
+	"link":"https://stephenrcase.com/2017/12/30/2017-writing-year-in-review/",
+	"title":"2017 Writing Year in Review",
+	"author":"boldsaintcroix",
+	"image":"/images/avatars/boldsaintcroix.jpg",
+	"date":"2017-12-30"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2017/11/when-should-we-read-fourth-mansions-now.html",
+	"title":"When Should We Read Fourth Mansions? Now More Than Ever",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2017-11-29"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2017/11/25/my-heart-leap-up/",
+	"title":"My Heart Leap Up",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2017-11-25"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2017/09/harpo-marx-and-albert-alligator.html",
+	"title":"Harpo Marx and Albert the Alligator",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2017-09-10"
+},
+{
+	"link":"https://rjwizard.wordpress.com/2017/07/20/graves-balls-and-crosses/",
+	"title":"Graves, Balls and Crosses",
+	"author":"bensira587",
+	"image":"/images/avatars/rjwizard.jpg",
+	"date":"2017-07-20"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2017/06/fools-ranking.html",
+	"title":"Fool's Ranking",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2017-06-27"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2017/06/youll-add-to-it-yourself-in-your-death.html",
+	"title":"\"You'll add to it yourself in your death straits, if there is any deformed originality in you.\"",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2017-06-27"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2017/05/the-flame-is-green-1971.html",
+	"title":"The Flame is Green (1971)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2017-05-16"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2017/04/take-it-for-gift-take-it-for-granted-it.html",
+	"title":"take it for gift, take it for granted; it was for his openness that a number of amazing worlds happened to him and can happen to you.",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2017-04-25"
+},
+{
+	"link":"https://ralafferty.tumblr.com/post/157432477227",
+	"title":"80.6 Archipelago",
+	"author":"epiktistes",
+	"image":"/images/avatars/ralafferty-tumblr.png",
+	"date":"2017-02-19"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/12/i-always-break-them-said-monstrous-face.html",
+	"title":"\"I always break them,\" said the monstrous face.",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-12-24"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/11/in-funny-paper.html",
+	"title":"In the funny paper.",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-11-15"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/10/lafferty-blurbs-wolfe.html",
+	"title":"Lafferty blurbs Wolfe.",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-10-27"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/08/a-rundown-of-dozen-or-so-of-laffertys.html",
+	"title":"A rundown of a dozen or so of Lafferty's novels",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-08-04"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/06/reading-argo-cycle-part-3-human-race-is.html",
+	"title":"Reading the Argo Cycle part 3 - The Human Race is Made Up Entirely of Glowing Geniuses (some initial thoughts on the complete 'The Devil is Dead' trilogy)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-06-30"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2016/06/drunken-reveries.html",
+	"title":"Drunken Reveries",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2016-06-13"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/06/laffertys-80s-novels.html",
+	"title":"Lafferty's 80s novels",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-06-11"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/05/pangnosticism.html",
+	"title":"Pangnosticism",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-05-31"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2016/05/revisiting-bookshelf.html",
+	"title":"Revisiting the Bookshelf",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2016-05-27"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/05/links-links-links.html",
+	"title":"Links Links Links",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-05-09"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/03/algis-budrys-f-november-1983.html",
+	"title":"Algis Budrys, F&SF November 1983",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-03-31"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/03/death-to-everyone-or-3-suggestions-for.html",
+	"title":"Death to Everyone, or, 3 Suggestions for Masters Theses, or, \"Any action in which I am prepared to lose my life resembles war.\"",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-03-30"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2016/03/the-french-collection.html",
+	"title":"The French Collection",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2016-03-17"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/03/finnegan-had-bottle.html",
+	"title":"Finnegan had a bottle.",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-03-12"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/02/the-skokie-who-lost-his-wife.html",
+	"title":"The Skokie Who Lost His Wife",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-02-26"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/02/reading-argo-cycle-part-2-archipelago.html",
+	"title":"Reading the Argo Cycle part 2 - Archipelago Ch. 1: Hans & Marie & the Poetry-Eating Squirrels",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-02-24"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/02/the-shelni-who-turned-into-tree.html",
+	"title":"The Shelni Who Turned into a Tree",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-02-13"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/02/the-shelni-who-lost-his-burial-tooth.html",
+	"title":"The Shelni Who Lost His Burial Tooth",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-02-13"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2016/02/they-gave-ghostly-thing-release.html",
+	"title":"\"They gave the Ghostly Thing release\"",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2016-02-09"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/02/lafferty-news-issue-5.html",
+	"title":"Lafferty News (Issue 5)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-02-08"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2016/02/reading-argo-cycle-part-1.html",
+	"title":"Reading the Argo Cycle - part 1",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2016-02-07"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2016/01/woohoo-and-please.html",
+	"title":"WooHoo! and Please!",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2016-01-12"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/09/excerpt-from-boomer-flats.html",
+	"title":"Excerpt from 'Boomer Flats'",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-09-29"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2015/09/the-endings-of-them-are-very-weak-and.html",
+	"title":"ALL THE ENDINGS, or THERE AREN'T ANY ENDINGS",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2015-09-15"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/09/a-prelude-to-laffertys-weirder-tales.html",
+	"title":"A Prelude to Lafferty's Weirder Tales",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-09-07"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/09/short-story-review-8-heart-of-stone.html",
+	"title":"Short Story Review # 8: Heart Of Stone, Dear (1983)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-09-05"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/09/offering-few-of-my-extra-copies-of.html",
+	"title":"Offering a few of my extra copies of Lafferty as perks...",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-09-01"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/08/short-story-review-7-transcendent.html",
+	"title":"Short Story Review # 7: The Transcendent Tigers (1964)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-08-31"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2015/08/yet-another-feast-call-for-action.html",
+	"title":"Yet Another Feast - A Call For Action",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2015-08-20"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/08/ecomonstrous-laffertymccarthy-phd-on.html",
+	"title":"Ecomonstrous Lafferty/McCarthy PhD on Indiegogo",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-08-18"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/08/lafferty-news-issue-4.html",
+	"title":"Lafferty News (Issue 4)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-08-15"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2015/08/why-i-read-new-books.html",
+	"title":"Why I Read New Books",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2015-08-10"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/07/short-story-review-6-narrow-valley-1966.html",
+	"title":"Short Story Review # 6: Narrow Valley (1966)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-07-31"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/06/ecomonstrous-environments-in-fiction-of.html",
+	"title":"'Ecomonstrous Environments in the Fiction of R. A. Lafferty and Cormac McCarthy' (dissertation uploaded!)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-06-23"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2015/06/musics.html",
+	"title":"'the musics'",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2015-06-12"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/06/short-story-review-5-parthen-1973.html",
+	"title":"Short Story Review # 5: Parthen (1973)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-06-10"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2015/06/quick-thoughts-on-fourth-mansions.html",
+	"title":"Quick Thoughts on Fourth Mansions",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2015-06-09"
+},
+{
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/06/short-story-review-4-maybe-jones-and.html",
+	"title":"Short Story Review # 4: Maybe Jones and the City (1968)",
+	"author":"Daniel Otto Jack Petersen",
+	"image":"/images/avatars/antsofgodarequeerfish.jpg",
+	"date":"2015-06-07"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2015/06/down-with-dead-men.html",
+	"title":"DOWN WITH THE DEAD MEN",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2015-06-07"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2015/06/when-fandoms-collide.html",
+	"title":"When Fandoms Collide",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2015-06-02"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2015/05/do-we-all-have-our-salt.html",
+	"title":"Do we all have our salt? It's important that we should.",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2015-05-11"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2015/05/and-humanly-inhabited-universe-thats-us.html",
+	"title":"And the humanly inhabited universe--that's us!",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2015-05-05"
+},
+{
+	"link":"https://failingevenbetter.blogspot.com/2015/04/and-what-does-he-say-of-himself.html",
+	"title":"And what does he say of himself?",
+	"author":"trawlerman",
+	"image":"/images/avatars/failingevenbetter.jpg",
+	"date":"2015-04-19"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2015/04/feast-of-laughter-2-is-here.html",
+	"title":"Feast of Laughter 2 is Here!",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2015-04-07"
+},
+{
+	"link":"https://www.yetanotherlaffertyblog.com/2015/03/watch-this-space.html",
+	"title":"Watch This Space",
+	"author":"Kevin Cheek",
+	"image":"/images/avatars/yetanotherlaffertyblog.jpg",
+	"date":"2015-03-05"
+},
+{
+	"link":"https://apbsal.blogspot.com/2015/01/seven-day-terror-by-r-lafferty.html",
 	"title":"\"Seven-Day Terror\" by R. A. Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-29",
+	"date":"2015-01-29"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/r-lafferty-on-hugo-award.html",
+	"link":"https://apbsal.blogspot.com/2015/01/r-lafferty-on-hugo-award.html",
 	"title":"R. A. Lafferty on the Hugo Award",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-28",
+	"date":"2015-01-28"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/r-lafferty-on-terry-carr-on-getting-and.html",
+	"link":"https://apbsal.blogspot.com/2015/01/r-lafferty-on-terry-carr-on-getting-and.html",
 	"title":"R. A. Lafferty on Terry Carr on Getting and Keeping a Reader",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-28",
+	"date":"2015-01-28"
 },
 {
 	"link":"https://rjwizard.wordpress.com/2015/01/27/i-know-something-you-dont-know/",
 	"title":"I Know Something You Don&#8217;t know&#8230;",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2015-01-27",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2015-01-27"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/in-our-block-by-r-lafferty.html",
+	"link":"https://apbsal.blogspot.com/2015/01/in-our-block-by-r-lafferty.html",
 	"title":"\"In Our Block\" by R. A. Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-27",
+	"date":"2015-01-27"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=13468",
+	"link":"https://www.lawrenceperson.com/?p=13468",
 	"title":"Library Additions: Two R. A. Lafferty-Related Works",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2015-01-26",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2015-01-26"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/nine-hundred-grandmothers-by-r-lafferty.html",
+	"link":"https://apbsal.blogspot.com/2015/01/nine-hundred-grandmothers-by-r-lafferty.html",
 	"title":"“Nine Hundred Grandmothers” by R. A. Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-24",
+	"date":"2015-01-24"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/euremas-dam-by-r-lafferty.html",
+	"link":"https://apbsal.blogspot.com/2015/01/euremas-dam-by-r-lafferty.html",
 	"title":"\"Eurema’s Dam\" by R. A. Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-23",
+	"date":"2015-01-23"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/slow-tuesday-night-by-r-lafferty.html",
+	"link":"https://apbsal.blogspot.com/2015/01/slow-tuesday-night-by-r-lafferty.html",
 	"title":"\"Slow Tuesday Night\" by R. A. Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-22",
+	"date":"2015-01-22"
 },
 {
 	"link":"https://rjwizard.wordpress.com/2015/01/21/having-fun-with-the-storymatic/",
 	"title":"Having fun with The Storymatic",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2015-01-21",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2015-01-21"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/narrow-valley-by-r-lafferty.html",
+	"link":"https://apbsal.blogspot.com/2015/01/narrow-valley-by-r-lafferty.html",
 	"title":"“Narrow Valley” by R. A. Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-21",
+	"date":"2015-01-21"
 },
 {
-	"link":"http://apbsal.blogspot.com/2015/01/r-lafferty-fan-club.html",
+	"link":"https://apbsal.blogspot.com/2015/01/r-lafferty-fan-club.html",
 	"title":"R. A. Lafferty Fan Club",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2015-01-20",
+	"date":"2015-01-20"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2015/01/again-buffalopunk-lafferty-and-weird.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/01/again-buffalopunk-lafferty-and-weird.html",
 	"title":"Again, Buffalopunk - Lafferty and Weird West",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2015-01-15",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2015-01-15"
 },
 {
 	"link":"https://rjwizard.wordpress.com/2015/01/15/partial-review-of-the-man-with-the-aura-the-collected-short-work-of-r-a-lafferty-volume-two/",
 	"title":"Partial Review of The Man with the Aura: The Collected Short Work of R.A...",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2015-01-15",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2015-01-15"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2015/01/lafferty-news-issue-3.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2015/01/lafferty-news-issue-3.html",
 	"title":"Lafferty News (Issue 3!)",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2015-01-12",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2015-01-12"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2015/01/one-story-starts-and-within-that-story.html",
+	"link":"https://failingevenbetter.blogspot.com/2015/01/one-story-starts-and-within-that-story.html",
 	"title":"One story starts and within that story another story starts and within t...",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2015-01-11",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2015-01-11"
 },
 {
 	"link":"https://rjwizard.wordpress.com/2015/01/09/the-man-with-the-aura-the-collected-short-fiction-of-r-a-lafferty-volume-2/",
 	"title":"The Man with the Aura: The Collected Short Fiction of R.A. Lafferty Volu...",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2015-01-09",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2015-01-09"
 },
 {
-	"link":"http://mporcius.blogspot.com/2015/01/future-corruption-1-lupoff-gloeckner.html",
+	"link":"https://mporcius.blogspot.com/2015/01/future-corruption-1-lupoff-gloeckner.html",
 	"title":"Future Corruption 1: Lupoff, Gloeckner, Goldin & Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2015-01-06",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2015-01-06"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/107203481747",
+	"link":"https://ralafferty.tumblr.com/post/107203481747",
 	"title":"Second Helping",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2015-01-05",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2015-01-05"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2015/01/a-call-to-action-contribute-to-feast-of.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2015/01/a-call-to-action-contribute-to-feast-of.html",
 	"title":"A Call to Action - Contribute to Feast of Laughter Issue 2",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2015-01-03",
+	"date":"2015-01-03"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2015/01/02/playing-with-words/",
+	"link":"https://rjwizard.wordpress.com/2015/01/02/playing-with-words/",
 	"title":"Playing with Words",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2015-01-02",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2015-01-02"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/12/three-stories-by-david-r-bunch-from.html",
+	"link":"https://mporcius.blogspot.com/2014/12/three-stories-by-david-r-bunch-from.html",
 	"title":"Three stories by David R. Bunch from Fantastic",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-12-27",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-12-27"
 },
 {
 	"link":"https://stephenrcase.wordpress.com/2014/12/23/does-anyone-else-have-something-further-to-add/",
 	"title":"Does Anyone Else Have Something Further to Add?",
 	"author":"boldsaintcroix",
 	"image":"/images/boldsaintcroix.jpg",
-	"date":"2014-12-23",
+	"date":"2014-12-23"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/12/in-fact-i-hate-to-go-at-all.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/12/in-fact-i-hate-to-go-at-all.html",
 	"title":"In fact, I hate to go at all.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-12-19",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-12-19"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/12/the-collected-short-stories-volume-1.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/12/the-collected-short-stories-volume-1.html",
 	"title":"The Collected Short Stories Volume 1",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-12-18",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-12-18"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/12/14/how-did-i-end-up-on-a-lafferty-site/",
+	"link":"https://rjwizard.wordpress.com/2014/12/14/how-did-i-end-up-on-a-lafferty-site/",
 	"title":"How Did I End Up On A Lafferty Site?",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-12-14",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-12-14"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/12/entire-and-perfect-chrysolite-1970.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/12/entire-and-perfect-chrysolite-1970.html",
 	"title":"'Entire and Perfect Chrysolite' (1970) - brief short story review",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-12-10",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-12-10"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/12/fourth-mansions-again-its-like-vintage.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/12/fourth-mansions-again-its-like-vintage.html",
 	"title":" Fourth Mansions again: it's like a vintage animated cartoon made of wor...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-12-06",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-12-06"
 },
 {
-        "link":"http://failingevenbetter.blogspot.com/2014/12/or-how-can-someone-enter-strong-mans.html",
+        "link":"https://failingevenbetter.blogspot.com/2014/12/or-how-can-someone-enter-strong-mans.html",
         "title":"Or how can someone enter a strong man’s house and plunder his goods, u...",
         "author":"trawlerman",
-        "image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-        "date":"2014-12-06",
+        "image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+        "date":"2014-12-06"
 },
 {
-        "link":"http://failingevenbetter.blogspot.com/2014/12/dammit-fat-man-i-will-ask-questions-and.html",
-        "title":"Dammit, fat man, I will ask questions and I won't hide.....I'm not
-stupi...",
+        "link":"https://failingevenbetter.blogspot.com/2014/12/dammit-fat-man-i-will-ask-questions-and.html",
+        "title":"Dammit, fat man, I will ask questions and I won't hide.....I'm not\nstupi...",
         "author":"trawlerman",
-        "image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-        "date":"2014-12-03",
+        "image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+        "date":"2014-12-03"
 },
 {
-        "link":"http://antsofgodarequeerfish.blogspot.com/2014/11/another-brief-short-story-review-wagons.html",
+        "link":"https://antsofgodarequeerfish.blogspot.com/2014/11/another-brief-short-story-review-wagons.html",
         "title":"Another brief short story review - 'The Wagons' (1959)",
         "author":"Daniel Otto Jack Petersen",
-        "image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-        "date":"2014-11-29",
+        "image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+        "date":"2014-11-29"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/11/we-didnt-know-it-was-impossible-so-we.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/11/we-didnt-know-it-was-impossible-so-we.html",
 	"title":"We Didn't Know It Was Impossible, So We Did It.",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-11-24",
+	"date":"2014-11-24"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/11/the-world-turns-in-its-sleep-and-parts.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/11/the-world-turns-in-its-sleep-and-parts.html",
 	"title":"'The world turns in its sleep, and parts of the world have moments of wa...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-11-22",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-11-22"
 },
 {
 	"link":"https://stephenrcase.wordpress.com/2014/11/18/strange-doings/",
 	"title":"Strange Doings",
 	"author":"boldsaintcroix",
 	"image":"/images/boldsaintcroix.jpg",
-	"date":"2014-11-18",
+	"date":"2014-11-18"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/102980153427",
+	"link":"https://ralafferty.tumblr.com/post/102980153427",
 	"title":"Heaven, the Far Stars, and Tulsa, Okla.",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-18",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-18"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/102837431377",
+	"link":"https://ralafferty.tumblr.com/post/102837431377",
 	"title":"A Printable Feast",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-16",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-16"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/11/join-feast.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/11/join-feast.html",
 	"title":"Join the Feast!",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-11-13",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-11-13"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/102459043047",
+	"link":"https://ralafferty.tumblr.com/post/102459043047",
 	"title":"Lafferty panel at World Fantasy",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-12",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-12"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/102404246242",
+	"link":"https://ralafferty.tumblr.com/post/102404246242",
 	"title":"Lafferty in Locus",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-11",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-11"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/102281136342",
+	"link":"https://ralafferty.tumblr.com/post/102281136342",
 	"title":"RAL in SFS",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-10",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-10"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/102259104687",
+	"link":"https://ralafferty.tumblr.com/post/102259104687",
 	"title":"RAL in SFS",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-10",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-10"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/11/the-door-into-dozen-or-hundred-planet.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/11/the-door-into-dozen-or-hundred-planet.html",
 	"title":"The Door Into A Dozen Or A Hundred Planet-Falls A Day (HAPPY 100th BIRTH...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-11-07",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-11-07"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/101983528482",
+	"link":"https://ralafferty.tumblr.com/post/101983528482",
 	"title":"Lafferty's Door",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-06",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-06"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/11/lafferty-news-issue-2.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/11/lafferty-news-issue-2.html",
 	"title":"LAFFERTY NEWS! (issue 2)",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-11-06",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-11-06"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/101900921217",
+	"link":"https://ralafferty.tumblr.com/post/101900921217",
 	"title":"Hayakawa SF Lafferty Centennial issue",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-05",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-05"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/101718354377",
+	"link":"https://ralafferty.tumblr.com/post/101718354377",
 	"title":"Lafferty Centennial Panel at Worldcon",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-11-03",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-11-03"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/10/forget-lot-of-people-and-mix-others-up.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/10/forget-lot-of-people-and-mix-others-up.html",
 	"title":"\"I forget a lot of the people, and mix the others up before you get arou...",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-10-30",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-10-30"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/10/there-were-also-hold-it-hold-it-r.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/10/there-were-also-hold-it-hold-it-r.html",
 	"title":"'There were also - hold it, hold it!': R. A. Lafferty's Object-Opulent O...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-10-27",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-10-27"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/10/25/lafferty-quotes/",
+	"link":"https://rjwizard.wordpress.com/2014/10/25/lafferty-quotes/",
 	"title":"Lafferty Quotes",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-10-25",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-10-25"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/10/all-stories.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/10/all-stories.html",
 	"title":"All the Stories",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-10-24",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-10-24"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/10/rainbird.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/10/rainbird.html",
 	"title":"Rainbird",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-10-22",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-10-22"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/10/today-i-wonder-why-i-didnt-simply-do-it.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/10/today-i-wonder-why-i-didnt-simply-do-it.html",
 	"title":"'Today, I wonder why I didn't simply do it' - Michael Bishop reminisces ...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-10-18",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-10-18"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/10/against-grain-stories-songs-of.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/10/against-grain-stories-songs-of.html",
 	"title":"'against-the-grain stories; songs-of-rebellion stories even... restructu...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-10-16",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-10-16"
 },
 {
 	"link":"http://www.rawillumination.net/2014/10/sean-gabb-meet-ra-lafferty.html",
 	"title":"Sean Gabb, meet R.A. Lafferty!",
 	"author":"Tom Jackson",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2014-10-14",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2014-10-14"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/10/this-great-redemptive-recoil.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/10/this-great-redemptive-recoil.html",
 	"title":"This great redemptive recoil",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-10-14",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-10-14"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=13085",
+	"link":"https://www.lawrenceperson.com/?p=13085",
 	"title":"Library Addition: Rare Hardback Lafferty Chapbook",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2014-10-13",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2014-10-13"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/10/neil-g-gettin-in-on-lafferty-banter.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/10/neil-g-gettin-in-on-lafferty-banter.html",
 	"title":"Neil G. gettin in on the Lafferty banter...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-10-11",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-10-11"
 },
 {
 	"link":"http://www.rawillumination.net/2014/10/ra-lafferty-poised-for-comeback.html",
 	"title":"R.A. Lafferty poised for a comeback?",
 	"author":"Tom Jackson",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2014-10-10",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2014-10-10"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/10/eco-monstrosity-in-cormac-mccarthy-and.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/10/eco-monstrosity-in-cormac-mccarthy-and.html",
 	"title":"Eco-Monstrosity in Cormac McCarthy and R. A. Lafferty (my dissertation p...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-10-03",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-10-03"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/09/23/way-station-and-serpents-egg/",
+	"link":"https://rjwizard.wordpress.com/2014/09/23/way-station-and-serpents-egg/",
 	"title":"WAY STATION and SERPENT&#8217;S EGG",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-09-23",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-09-23"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/09/dan-ktistec.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/09/dan-ktistec.html",
 	"title":"Dan-Ktistec",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-09-16",
+	"date":"2014-09-16"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/09/and-time-is-one-thing-we-have-plenty-of.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/09/and-time-is-one-thing-we-have-plenty-of.html",
 	"title":"And time is the one thing we have plenty of.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-09-14",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-09-14"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/09/well-its-living-and-living-in-magic.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/09/well-its-living-and-living-in-magic.html",
 	"title":"Well, it's a living, and living in Magic Baghdad is worth everything.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-09-14",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-09-14"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/08/dangerous-visions-from-poul-anderson-r.html",
+	"link":"https://mporcius.blogspot.com/2014/08/dangerous-visions-from-poul-anderson-r.html",
 	"title":"Dangerous Visions from Poul Anderson, R. A. Lafferty, and Roger Zelazny",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-08-31",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-08-31"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/08/30/okla-hannali/",
+	"link":"https://rjwizard.wordpress.com/2014/08/30/okla-hannali/",
 	"title":"Okla Hannali",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-08-30",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-08-30"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/08/30/another-lafferty-acquisition/",
+	"link":"https://rjwizard.wordpress.com/2014/08/30/another-lafferty-acquisition/",
 	"title":"Another Lafferty Acquisition",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-08-30",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-08-30"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/08/25/yet-another-lafferty-acquisition/",
+	"link":"https://rjwizard.wordpress.com/2014/08/25/yet-another-lafferty-acquisition/",
 	"title":"Yet Another Lafferty Acquisition",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-08-25",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-08-25"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/08/oh-rise-again-and-fight-some-more-dead.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/08/oh-rise-again-and-fight-some-more-dead.html",
 	"title":"Oh rise again and fight some more, dead people! (A Memoir by R. A. Laffe...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-08-22",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-08-22"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/08/r-lafferty-writes-like-no-one-else.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/08/r-lafferty-writes-like-no-one-else.html",
 	"title":"R. A. Lafferty writes like no one else, inventively strange and characte...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-08-21",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-08-21"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/08/lafferty-news-thats-right-news.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/08/lafferty-news-thats-right-news.html",
 	"title":"Lafferty news (that’s right, NEWS!) – Reminiscent of a Future",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-08-17",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-08-17"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/08/15/showing-off/",
+	"link":"https://rjwizard.wordpress.com/2014/08/15/showing-off/",
 	"title":"Showing Off",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-08-15",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-08-15"
 },
 {
 	"link":"http://rjwizard.wordpress.com/2014/08/11/little-toodads/",
 	"title":"Little Toodads",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-08-11",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-08-11"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/08/i-look-at-you-and-i-ask-whether-i-can.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/08/i-look-at-you-and-i-ask-whether-i-can.html",
 	"title":"\"I look at you and I ask whether I can ever enter into an alien mind and...",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-08-09",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-08-09"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/08/that-had-also-been-case-with-puca.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/08/that-had-also-been-case-with-puca.html",
 	"title":"\"That had also been the case with the Puca.\"",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-08-09",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-08-09"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/07/20/a-science-fiction-feast/",
+	"link":"https://rjwizard.wordpress.com/2014/07/20/a-science-fiction-feast/",
 	"title":"A Science Fiction Feast!",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-07-20",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-07-20"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/07/he-dismembers-so-that-we-may-all-re.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/07/he-dismembers-so-that-we-may-all-re.html",
 	"title":"\"He dismembers so that we may all re-member.\"",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-07-11",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-07-11"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/07/reality-raw-murderous-reality-broke.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/07/reality-raw-murderous-reality-broke.html",
 	"title":"\"Reality, raw murderous reality broke into her contrived world.\"",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-07-10",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-07-10"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/07/you-show-signs-of-levity-and-that-is.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/07/you-show-signs-of-levity-and-that-is.html",
 	"title":"\"You show signs of levity, and that is the one thing not permitted here....",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-07-09",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-07-09"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/90693992487",
+	"link":"https://ralafferty.tumblr.com/post/90693992487",
 	"title":"Excerpt 2: Austro and the Colors of Heaven",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-07-03",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-07-03"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/06/quark3-part3-harrison-stanley-veitch.html",
+	"link":"https://mporcius.blogspot.com/2014/06/quark3-part3-harrison-stanley-veitch.html",
 	"title":"Quark/3 (Part3): Harrison, Stanley, Veitch, Bailey, & Vickers",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-06-23",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-06-23"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/06/quark3-part-1-penney-delany-hacker.html",
+	"link":"https://mporcius.blogspot.com/2014/06/quark3-part-1-penney-delany-hacker.html",
 	"title":"Quark/3 (Part 1): Penney, Delany, Hacker, Simpson, Lafferty, Eklund, La ...",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-06-18",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-06-18"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/06/my-brain-reels-moaned-homer-man-reality.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/06/my-brain-reels-moaned-homer-man-reality.html",
 	"title":"\"My brain reels,\" moaned Homer the man. \"Reality melts away.\"",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-06-13",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-06-13"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/06/he-had-finely-tuned-soul-but-it-had.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/06/he-had-finely-tuned-soul-but-it-had.html",
 	"title":"He had a finely tuned soul, but it had a wide range.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-06-13",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-06-13"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/88340864802",
+	"link":"https://ralafferty.tumblr.com/post/88340864802",
 	"title":"To what extent was Lafferty familiar with the work of Joyce?",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-06-09",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-06-09"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/06/in-beginning.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/06/in-beginning.html",
 	"title":"In the Beginning",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-06-09",
+	"date":"2014-06-09"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/06/an-act-of-great-kindness.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/06/an-act-of-great-kindness.html",
 	"title":"An Act of Great Kindness ",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-06-08",
+	"date":"2014-06-08"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/06/i-go-for-you-too-blob.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/06/i-go-for-you-too-blob.html",
 	"title":"I go for you too, blob.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-06-05",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-06-05"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/05/finished-past-master-not-review.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/05/finished-past-master-not-review.html",
 	"title":"Finished Past Master Not-a-Review",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-05-23",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-05-23"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/05/the-rolling-stones-by-robert-heinlein.html",
+	"link":"https://mporcius.blogspot.com/2014/05/the-rolling-stones-by-robert-heinlein.html",
 	"title":"The Rolling Stones by Robert Heinlein",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-05-23",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-05-23"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/05/fb-chatter-re-posted.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/05/fb-chatter-re-posted.html",
 	"title":"FB Chatter Re-posted.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-05-21",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-05-21"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/05/it-is-impossible-but-it-is-so.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/05/it-is-impossible-but-it-is-so.html",
 	"title":"It is impossible, but it is so.",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-05-20",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-05-20"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/05/the-man-who-made-models-4-square-and.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/05/the-man-who-made-models-4-square-and.html",
 	"title":"The Man Who Made Models 4: Square and Above Board",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-05-20",
+	"date":"2014-05-20"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/05/three-tales-of-new-mind-lafferty.html",
+	"link":"https://mporcius.blogspot.com/2014/05/three-tales-of-new-mind-lafferty.html",
 	"title":"Three Tales of The New Mind: Lafferty, Malzberg, and Green",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-05-20",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-05-20"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/05/19/good-science-fiction-sites/",
+	"link":"https://rjwizard.wordpress.com/2014/05/19/good-science-fiction-sites/",
 	"title":"Good Science Fiction Sites",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-05-19",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-05-19"
 },
 {
-	"link":"http://rjwizard.wordpress.com/2014/05/18/not-to-mention-camels-and-time-travel/",
+	"link":"https://rjwizard.wordpress.com/2014/05/18/not-to-mention-camels-and-time-travel/",
 	"title":"Not to Mention Camels and Time Travel",
 	"author":"bensira587",
-	"image":"http://www.ralafferty.org/images/rjwizard.jpg",
-	"date":"2014-05-18",
+	"image":"https://www.ralafferty.org/images/rjwizard.jpg",
+	"date":"2014-05-18"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/05/the-most-wonderful-thing-in-world-since.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/05/the-most-wonderful-thing-in-world-since.html",
 	"title":"The most wonderful thing in the world since the Evangels",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-05-17",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-05-17"
 },
 {
-	"link":"http://failingevenbetter.blogspot.com/2014/05/laffertian-numerology.html",
+	"link":"https://failingevenbetter.blogspot.com/2014/05/laffertian-numerology.html",
 	"title":"Laffertian Numerology",
 	"author":"trawlerman",
-	"image":"http://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
-	"date":"2014-05-10",
+	"image":"https://1.bp.blogspot.com/-vLwmKcDMBzg/U667sjPycmI/AAAAAAAAA2Y/UzL0j0IWK8U/s1600/*",
+	"date":"2014-05-10"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-3-hole-on-corner.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-3-hole-on-corner.html",
 	"title":"The Man Who Made Models 3: The Hole on the Corner",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-04-29",
+	"date":"2014-04-29"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-2-six-fingers.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-2-six-fingers.html",
 	"title":"The Man Who Made Models 2: The Six Fingers of Time",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-04-22",
+	"date":"2014-04-22"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-1-man-who-made.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-1-man-who-made.html",
 	"title":"The Man Who Made Models 1: The Man Who Made Models",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-04-11",
+	"date":"2014-04-11"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/82276746832",
+	"link":"https://ralafferty.tumblr.com/post/82276746832",
 	"title":"Excerpt",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-04-10",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-04-10"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-introduction.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-introduction.html",
 	"title":"The Man Who Made Models: Introduction",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-04-08",
+	"date":"2014-04-08"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/04/lafferty-as-writer-of-mystical-slashers.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/04/lafferty-as-writer-of-mystical-slashers.html",
 	"title":"Lafferty as writer of Mystical Slashers",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-04-01",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-04-01"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/03/an-excessively-normal-childhood.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/03/an-excessively-normal-childhood.html",
 	"title":"An Excessively Normal Childhood (according to Lafferty)",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-03-27",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-03-27"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/03/three-1970s-hugo-winners-leiber.html",
+	"link":"https://mporcius.blogspot.com/2014/03/three-1970s-hugo-winners-leiber.html",
 	"title":"Three 1970s Hugo Winners: Leiber, Sturgeon, Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-03-22",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-03-22"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/79950885586",
-	"title":"philsandifer:
-
-lastwarinalbion:
-
-Figure 228: A parking attendant...",
+	"link":"https://ralafferty.tumblr.com/post/79950885586",
+	"title":"philsandifer:\n\nlastwarinalbion:\n\nFigure 228: A parking attendant...",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-03-18",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-03-18"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/03/not-to-mention-camels-1976-interworld.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/03/not-to-mention-camels-1976-interworld.html",
 	"title":"Not To Mention Camels (1976) - Interworld Horror & Ultra-Purple Fun with...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-03-09",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-03-09"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/03/serpents-egg-1987-that-wonderful-that.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/03/serpents-egg-1987-that-wonderful-that.html",
 	"title":"Serpent's Egg (1987) - 'That wonderful, that blessed, that hope-of-the-w...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-03-08",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-03-08"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2014/02/new-lafferty-facebook-page.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2014/02/new-lafferty-facebook-page.html",
 	"title":"new Lafferty Facebook Page",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2014-02-25",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2014-02-25"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/01/the-man-who-made-models.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/01/the-man-who-made-models.html",
 	"title":"The Man Who Made Models",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-01-27",
+	"date":"2014-01-27"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/74655381463",
+	"link":"https://ralafferty.tumblr.com/post/74655381463",
 	"title":"How Lafferty Wrote",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-01-26",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-01-26"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/01/ringing-changes-1-parthen.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/01/ringing-changes-1-parthen.html",
 	"title":"Ringing Changes 1: Parthen",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-01-24",
+	"date":"2014-01-24"
 },
 {
-	"link":"http://apbsal.blogspot.com/2014/01/free-ebooks-of-gran.html",
+	"link":"https://apbsal.blogspot.com/2014/01/free-ebooks-of-gran.html",
 	"title":"Free ebooks of and info on Lafferty",
 	"author":"Trent Walters",
 	"image":"https://www.blogger.com/img/avatar_blue_m_96.png",
-	"date":"2014-01-21",
+	"date":"2014-01-21"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/73461686655",
+	"link":"https://ralafferty.tumblr.com/post/73461686655",
 	"title":"Where Things Stand",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-01-15",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-01-15"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/01/past-master-by-r-lafferty.html",
+	"link":"https://mporcius.blogspot.com/2014/01/past-master-by-r-lafferty.html",
 	"title":"Past Master by R. A. Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-01-13",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-01-13"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/01/revisiting-reintroduction-and.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/01/revisiting-reintroduction-and.html",
 	"title":"Revisiting Reintroduction and Crowdsourcing Consensus",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-01-08",
+	"date":"2014-01-08"
 },
 {
-	"link":"http://mporcius.blogspot.com/2014/01/the-reefs-of-earth-by-r-lafferty.html",
+	"link":"https://mporcius.blogspot.com/2014/01/the-reefs-of-earth-by-r-lafferty.html",
 	"title":"The Reefs of Earth by R. A. Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2014-01-05",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2014-01-05"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2014/01/the-back-door-of-history.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2014/01/the-back-door-of-history.html",
 	"title":"The Back Door of History",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2014-01-03",
+	"date":"2014-01-03"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/71976707931",
+	"link":"https://ralafferty.tumblr.com/post/71976707931",
 	"title":"2014: The Lafferty Centennial",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-01-02",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-01-02"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/71954673849",
+	"link":"https://ralafferty.tumblr.com/post/71954673849",
 	"title":"2014: The Lafferty Centennial",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2014-01-02",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2014-01-02"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/12/laffertian-fragments.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/12/laffertian-fragments.html",
 	"title":"Laffertian fragments",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-12-28",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-12-28"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/71083978757",
+	"link":"https://ralafferty.tumblr.com/post/71083978757",
 	"title":"In podcast 170 of Notes from Coode street, Neil Gaiman says that while L...",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-12-25",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-12-25"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/70874732451",
+	"link":"https://ralafferty.tumblr.com/post/70874732451",
 	"title":"Interlude: Archipelago and the Argo Legend",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-12-23",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-12-23"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/70817469251",
+	"link":"https://ralafferty.tumblr.com/post/70817469251",
 	"title":"F2. L.H. [Leo Hughes]",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-12-22",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-12-22"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/12/anthropological-sf-and-lafferty.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/12/anthropological-sf-and-lafferty.html",
 	"title":"anthropological SF and Lafferty",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-12-21",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-12-21"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/12/globular-narratology-and-glimmerings-of.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/12/globular-narratology-and-glimmerings-of.html",
 	"title":"Globular Narratology (and glimmerings of  a case for the greatness of La...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-12-16",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-12-16"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/12/merry-christmas-and-apocryphal-last.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/12/merry-christmas-and-apocryphal-last.html",
 	"title":"Merry Christmas and an Apocryphal Last Chapter",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-12-11",
+	"date":"2013-12-11"
 },
 {
-	"link":"http://mporcius.blogspot.com/2013/12/the-devil-is-dead-by-r-lafferty.html",
+	"link":"https://mporcius.blogspot.com/2013/12/the-devil-is-dead-by-r-lafferty.html",
 	"title":"The Devil Is Dead by R. A. Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2013-12-03",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2013-12-03"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/12/complete-lafferty-library-volume-1.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/12/complete-lafferty-library-volume-1.html",
 	"title":"Complete Lafferty Library Volume 1!",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-12-02",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-12-02"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/67312912483",
+	"link":"https://ralafferty.tumblr.com/post/67312912483",
 	"title":"There's an Alan Moore short story early in his career that he declined t...",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-11-17",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-11-17"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/67312428468",
+	"link":"https://ralafferty.tumblr.com/post/67312428468",
 	"title":"There's an Alan Moore short story early in his career that he declined t...",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-11-17",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-11-17"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/67238846185",
+	"link":"https://ralafferty.tumblr.com/post/67238846185",
 	"title":"There's an Alan Moore short story early in his career that he declined t...",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-11-17",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-11-17"
 },
 {
-	"link":"http://ralafferty.tumblr.com/post/67238791193",
+	"link":"https://ralafferty.tumblr.com/post/67238791193",
 	"title":"Follow-up to previous question - further research makes me strongly susp...",
 	"author":"epiktistes",
-	"image":"http://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
-	"date":"2013-11-17",
+	"image":"https://33.media.tumblr.com/avatar_6c731cdf1191_64.png",
+	"date":"2013-11-17"
 },
 {
-	"link":"http://mporcius.blogspot.com/2013/11/nine-hundred-grandmothers-and-groaning.html",
+	"link":"https://mporcius.blogspot.com/2013/11/nine-hundred-grandmothers-and-groaning.html",
 	"title":"“Nine Hundred Grandmothers” and “Groaning Hinges of the World” b...",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2013-11-08",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2013-11-08"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/11/roy-mega-and-austro-or-hazards-of.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/11/roy-mega-and-austro-or-hazards-of.html",
 	"title":"Roy Mega and Austro - or the Hazards of Reading Lafferty",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-11-04",
+	"date":"2013-11-04"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/11/the-oklahoma-troll.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/11/the-oklahoma-troll.html",
 	"title":"The Oklahoma Troll",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-11-03",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-11-03"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/10/cosmic-horror-vs-cosmic-laughter.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/10/cosmic-horror-vs-cosmic-laughter.html",
 	"title":"Cosmic Horror vs. Cosmic Laughter (Lovecraft vs. Lafferty)",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-10-29",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-10-29"
 },
 {
-	"link":"http://mporcius.blogspot.com/2013/10/for-all-poor-folks-at-picketwire-by-r.html",
+	"link":"https://mporcius.blogspot.com/2013/10/for-all-poor-folks-at-picketwire-by-r.html",
 	"title":"“For All the Poor Folks at Picketwire” by R. A. Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2013-10-17",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2013-10-17"
 },
 {
-	"link":"http://mporcius.blogspot.com/2013/10/narrow-valley-by-r-lafferty.html",
+	"link":"https://mporcius.blogspot.com/2013/10/narrow-valley-by-r-lafferty.html",
 	"title":"\"Narrow Valley\" by R. A. Lafferty",
 	"author":"MPorcius",
-	"image":"http://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
-	"date":"2013-10-16",
+	"image":"https://2.bp.blogspot.com/-AC7OBkk61C8/Tq2H3y_bH2I/AAAAAAAAACg/c-hXYJKr2-k/s220/minicth.JPG",
+	"date":"2013-10-16"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/10/not-getting-to-easterwine.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/10/not-getting-to-easterwine.html",
 	"title":"Not Getting To Easterwine",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-10-15",
+	"date":"2013-10-15"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/09/infecting-academia.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/09/infecting-academia.html",
 	"title":"Infecting Academia",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-09-17",
+	"date":"2013-09-17"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/08/reintroducing-world-to-lafferty-ideas.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/08/reintroducing-world-to-lafferty-ideas.html",
 	"title":"Reintroducing the World to Lafferty - Ideas on a Mass-Market Collection",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-08-15",
+	"date":"2013-08-15"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/08/my-laffety-bookshelf.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/08/my-laffety-bookshelf.html",
 	"title":"My Laffety Bookshelf",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-08-07",
+	"date":"2013-08-07"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/08/apocalyptic.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/08/apocalyptic.html",
 	"title":"Apocalyptic",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-08-02",
+	"date":"2013-08-02"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/07/pundits-in-effigy.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/07/pundits-in-effigy.html",
 	"title":"Pundits in Effigy",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-07-22",
+	"date":"2013-07-22"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/07/the-heresy-of-plot.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/07/the-heresy-of-plot.html",
 	"title":"The Heresy of Plot",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-07-02",
+	"date":"2013-07-02"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/06/you-cant-go-back-and-narrow-valley.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/06/you-cant-go-back-and-narrow-valley.html",
 	"title":"You Can't Go Back and a Narrow Valley",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-06-21",
+	"date":"2013-06-21"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/06/re-readability.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/06/re-readability.html",
 	"title":"Re-Readability",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-06-19",
+	"date":"2013-06-19"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/06/turning-book-over.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/06/turning-book-over.html",
 	"title":"Turning the Book Over",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-06-12",
+	"date":"2013-06-12"
 },
 {
-	"link":"http://www.yetanotherlaffertyblog.com/2013/06/authors-have-opinions.html",
+	"link":"https://www.yetanotherlaffertyblog.com/2013/06/authors-have-opinions.html",
 	"title":"Authors Have Opinions",
 	"author":"Kevin Cheek",
 	"image":"https://lh5.googleusercontent.com/-nCiql9ZRw50/AAAAAAAAAAI/AAAAAAAAATU/lIT7D4TPYWM/s46-c-k-no/photo.jpg",
-	"date":"2013-06-04",
+	"date":"2013-06-04"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/05/gut-level-books.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/05/gut-level-books.html",
 	"title":"Gut-Level Books",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-05-06",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-05-06"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/04/pan-therion-dream-master-or-boy-is-that.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/04/pan-therion-dream-master-or-boy-is-that.html",
 	"title":"Pan-Therion the Dream-Master (or \"Boy, is that ever a Bearcat!\")",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-04-28",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-04-28"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/04/planet-astrobe-from-above.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/04/planet-astrobe-from-above.html",
 	"title":"Planet Astrobe from above...",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-04-22",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-04-22"
 },
 {
-	"link":"http://antsofgodarequeerfish.blogspot.com/2013/04/the-trouble-with-going-beyond-cliche.html",
+	"link":"https://antsofgodarequeerfish.blogspot.com/2013/04/the-trouble-with-going-beyond-cliche.html",
 	"title":"The Trouble with Going Beyond Cliche",
 	"author":"Daniel Otto Jack Petersen",
-	"image":"http://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
-	"date":"2013-04-20",
+	"image":"https://lh3.googleusercontent.com/-MtedIW9IM-M/AAAAAAAAAAI/AAAAAAAAAOo/sTT9BjQKOtg/s80-c/photo.jpg",
+	"date":"2013-04-20"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2012/12/13/r-a-laffertys-parable-on-the-conciliar-revolution-from-his-unpublished-manuscript-deep-scars-of-thunder/",
+	"link":"https://hieronymopolis.wordpress.com/2012/12/13/r-a-laffertys-parable-on-the-conciliar-revolution-from-his-unpublished-manuscript-deep-scars-of-thunder/",
 	"title":"R.A. LAFFERTY&#8217;S PARABLES on the ABANDONMENT OF LITURGICAL LATIN an...",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2012-12-13",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2012-12-13"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/",
+	"link":"https://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/",
 	"title":"AT THE SLEEPY SAILOR : A Tribute to R.A. Lafferty",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2012-12-03",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2012-12-03"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2012/03/11/dan-knights-introduction-to-the-first-issue-of-his-short-lived-extremely-scarce-and-very-awesome-magazine-in-tribute-to-r-a-lafferty-the-boomer-flats-gazette/",
+	"link":"https://hieronymopolis.wordpress.com/2012/03/11/dan-knights-introduction-to-the-first-issue-of-his-short-lived-extremely-scarce-and-very-awesome-magazine-in-tribute-to-r-a-lafferty-the-boomer-flats-gazette/",
 	"title":"Dan Knight’s Introduction to the First Issue of his Short-lived, Extre...",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2012-03-11",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2012-03-11"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=7400",
+	"link":"https://www.lawrenceperson.com/?p=7400",
 	"title":"Unpublished R. A. Lafferty",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2012-01-26",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2012-01-26"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=4707",
+	"link":"https://www.lawrenceperson.com/?p=4707",
 	"title":"My Updated Books Wanted List",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2011-08-11",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2011-08-11"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=4675",
+	"link":"https://www.lawrenceperson.com/?p=4675",
 	"title":"So THAT&#8217;S Who&#8217;s Buying the Lafferty Estate",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2011-05-03",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2011-05-03"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2011/03/25/japanese-lafferty-artwork-scanned-out-of-dan-knight%e2%80%99s-boomer-flats-gazette/",
+	"link":"https://hieronymopolis.wordpress.com/2011/03/25/japanese-lafferty-artwork-scanned-out-of-dan-knight%e2%80%99s-boomer-flats-gazette/",
 	"title":"AWESOME JAPANESE LAFFERTY COVER ART scanned from Dan Knight’s Boomer F...",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2011-03-25",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2011-03-25"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=4145",
+	"link":"https://www.lawrenceperson.com/?p=4145",
 	"title":"R. A. Lafferty Estate for Sale?",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2011-03-03",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2011-03-03"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2011/02/21/epiktistes-on-time-from-arrive-at-easterwine-the-autobiography-of-a-ktistec-machine-as-conveyed-to-r-a-lafferty-1971/",
+	"link":"https://hieronymopolis.wordpress.com/2011/02/21/epiktistes-on-time-from-arrive-at-easterwine-the-autobiography-of-a-ktistec-machine-as-conveyed-to-r-a-lafferty-1971/",
 	"title":"EPIKTISTES ON TIME from Arrive at Easterwine : The Autobiography of a Kt...",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2011-02-22",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2011-02-22"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=3702",
+	"link":"https://www.lawrenceperson.com/?p=3702",
 	"title":"Most Significant Book Acquisitions in 2010",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2011-02-03",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2011-02-03"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2010/12/09/r-a-lafferty-on-secular-liberalism-the-religion-that-is-not-called-a-religion/",
+	"link":"https://hieronymopolis.wordpress.com/2010/12/09/r-a-lafferty-on-secular-liberalism-the-religion-that-is-not-called-a-religion/",
 	"title":"R.A. LAFFERTY on SECULAR LIBERALISM : &#8220;The Religion that is not ca...",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2010-12-09",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2010-12-09"
 },
 {
-	"link":"http://hieronymopolis.wordpress.com/2010/06/24/raphael-aloysius-laffertys-burlesqued-black-mass-in-his-book-past-master/",
+	"link":"https://hieronymopolis.wordpress.com/2010/06/24/raphael-aloysius-laffertys-burlesqued-black-mass-in-his-book-past-master/",
 	"title":"RAPHAEL ALOYSIUS LAFFERTY&#8217;S Burlesqued Black Mass in his book Past...",
 	"author":"Edward Thomas Horan III",
-	"image":"http://www.ralafferty.org/images/hieronymopolis.jpg",
-	"date":"2010-06-24",
+	"image":"https://www.ralafferty.org/images/hieronymopolis.jpg",
+	"date":"2010-06-24"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=595",
+	"link":"https://www.lawrenceperson.com/?p=595",
 	"title":"Lawrence Person&#8217;s Library of Science Fiction First Editions",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2010-01-01",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2010-01-01"
 },
 {
-	"link":"http://www.lawrenceperson.com/?p=147",
+	"link":"https://www.lawrenceperson.com/?p=147",
 	"title":"The Top Ten Books on my &#8220;Books Wanted&#8221; List",
 	"author":"Lawrence Person",
-	"image":"http://www.ralafferty.org/images/grey-avatar.jpg",
-	"date":"2009-11-26",
+	"image":"https://www.ralafferty.org/images/grey-avatar.jpg",
+	"date":"2009-11-26"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2009/06/all-people.html",
+	"link":"https://explanadadeavente.blogspot.com/2009/07/eye-popping-fact.html",
+	"title":"an eye-popping fact",
+	"author":"Daniel Díaz",
+	"image":"/images/avatars/explanadadeavente.png",
+	"date":"2009-07-25"
+},
+{
+	"link":"https://explanadadeavente.blogspot.com/2009/06/all-people.html",
 	"title":"All the People",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2009-06-01",
+	"date":"2009-06-01"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2009/03/placing-into-abyss.html",
+	"link":"https://explanadadeavente.blogspot.com/2009/03/placing-into-abyss.html",
 	"title":"placing into the abyss",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2009-03-14",
+	"date":"2009-03-14"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/10/maybe-this-explains-financial-crisis.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/10/maybe-this-explains-financial-crisis.html",
 	"title":"Maybe This Explains the Financial Crisis",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-10-06",
+	"date":"2008-10-06"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/07/westerns-with-odd-punctuation.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/07/westerns-with-odd-punctuation.html",
 	"title":"Westerns with odd punctuation",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-07-25",
+	"date":"2008-07-25"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/07/ginny-wrapped-in-sun.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/07/ginny-wrapped-in-sun.html",
 	"title":"Ginny Wrapped in the Sun",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-07-19",
+	"date":"2008-07-19"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/05/gushing-death-and-gushing-life.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/05/gushing-death-and-gushing-life.html",
 	"title":"Gushing Death and Gushing Life",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-05-04",
+	"date":"2008-05-04"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/04/to-die-little.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/04/to-die-little.html",
 	"title":"To die a little",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-04-01",
+	"date":"2008-04-01"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/02/invisible-except-to-teenager-eyes.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/02/invisible-except-to-teenager-eyes.html",
 	"title":"Invisible except to teenager eyes",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-02-15",
+	"date":"2008-02-15"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/02/mechanical-mass.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/02/mechanical-mass.html",
 	"title":"Mechanical mass",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-02-06",
+	"date":"2008-02-06"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2008/02/r-lafferty-reviewed-in-new-york-times.html",
+	"link":"https://explanadadeavente.blogspot.com/2008/02/r-lafferty-reviewed-in-new-york-times.html",
 	"title":"R. A. Lafferty in the New York Times",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2008-02-01",
+	"date":"2008-02-01"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/12/through-other-eyes.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/12/through-other-eyes.html",
 	"title":"Through other eyes",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-12-07",
+	"date":"2007-12-07"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/10/lafferty-on-shooting-and-being-shot-at.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/10/lafferty-on-shooting-and-being-shot-at.html",
 	"title":"Lafferty on shooting and being shot at",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-10-27",
+	"date":"2007-10-27"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/10/slow-tuesday-night.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/10/slow-tuesday-night.html",
 	"title":"Slow Tuesday Night",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-10-09",
+	"date":"2007-10-09"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/09/r-lafferty-on-lulu.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/09/r-lafferty-on-lulu.html",
 	"title":"R. A. Lafferty on Lulu",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-09-17",
+	"date":"2007-09-17"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/08/flatland.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/08/flatland.html",
 	"title":"Flatland",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-08-31",
+	"date":"2007-08-31"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/08/inhumanity-makes-us-human.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/08/inhumanity-makes-us-human.html",
 	"title":"Inhumanity makes us human",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-08-19",
+	"date":"2007-08-19"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/05/banality-of-dawn.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/05/banality-of-dawn.html",
 	"title":"The banality of dawn",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-05-28",
+	"date":"2007-05-28"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/05/choose-your-name.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/05/choose-your-name.html",
 	"title":"Choose your name",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-05-25",
+	"date":"2007-05-25"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/04/narrative-beings.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/04/narrative-beings.html",
 	"title":"Narrative Beings",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-04-21",
+	"date":"2007-04-21"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/03/missing-history-excess-history.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/03/missing-history-excess-history.html",
 	"title":"Missing history, excess history",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-03-10",
+	"date":"2007-03-10"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2007/03/michel-houellebecq-sobre-r-lafferty.html",
+	"link":"https://explanadadeavente.blogspot.com/2007/03/michel-houellebecq-sobre-r-lafferty.html",
 	"title":"Michel Houellebecq sobre R. A. Lafferty",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2007-03-01",
+	"date":"2007-03-01"
 },
 {
-	"link":"http://explanadadeavente.blogspot.com/2006/11/door-into-lafferty.html",
+	"link":"https://explanadadeavente.blogspot.com/2006/11/door-into-lafferty.html",
 	"title":"A door into Lafferty's mind",
 	"author":"Daniel Díaz",
 	"image":"https://lh6.googleusercontent.com/-Nm0SFvsHbHQ/AAAAAAAAAAI/AAAAAAAAAAA/zskrh8KyTOc/s120-c/photo.jpg",
-	"date":"2006-11-29",
-},
+	"date":"2006-11-29"
+}
   ]
 }

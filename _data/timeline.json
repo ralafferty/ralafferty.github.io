@@ -75,7 +75,7 @@
 	"year":"1932",
 	"age":"18",
 	"geography":"Tulsa, OK",
-	"title":"Graduated from <a href=\"http://www.casciahall.org\"><em>Cascia Hall</em></a> (Augustinian Prep School)",
+	"title":"Graduated from <a href=\"https://www.casciahall.org\"><em>Cascia Hall</em></a> (Augustinian Prep School)",
 	"icon":"fa-graduation-cap",
 	"references":[
 		{
@@ -285,11 +285,11 @@
 	"id":"tl-1969-pohl",
 	"year":"1969",
 	"age":"54",
-	"title":"Editor <a href=\"http://en.wikipedia.org/wiki/Frederik_Pohl\">Frederik Pohl</a> left Galaxy, ending RAL story run",
+	"title":"Editor <a href=\"https://en.wikipedia.org/wiki/Frederik_Pohl\">Frederik Pohl</a> left Galaxy, ending RAL story run",
 	"icon":"fa-money",
 	"references":[
 		{
-			"object":"http://en.wikipedia.org/wiki/Frederik_Pohl",
+			"object":"https://en.wikipedia.org/wiki/Frederik_Pohl",
 		},
 		{
 			"object":"This Land Press article, Nov 2013",
@@ -326,7 +326,7 @@
 	"age":"57",
 	"geography":"SF Bay Area, CA",
 	"icon":"fa-trophy",
-	"title":"Winner, <a href=\"http://web.archive.org/web/20100723200406/http://www.lib.utulsa.edu/speccoll/collections/lafferty/index3.htm\">Little Invisible Man</a> Award",
+	"title":"Winner, <a href=\"https://web.archive.org/web/20100723200406/http://www.lib.utulsa.edu/speccoll/collections/lafferty/index3.htm\">Little Invisible Man</a> Award",
 	},
 	{
 	"id":"tl-1973-toronto",
@@ -342,7 +342,7 @@
 	"age":"60",
 	"geography":"Japan",
 	"icon":"fa-trophy",
-	"title":"Winner, <a href=\"http://en.wikipedia.org/wiki/Seiun_Award\">Best Short Fiction</a>, <em>Seiun Award</em>",
+	"title":"Winner, <a href=\"https://en.wikipedia.org/wiki/Seiun_Award\">Best Short Fiction</a>, <em>Seiun Award</em>",
 	},
 	{
 	"id":"tl-1977-birmingham",
@@ -364,7 +364,7 @@
 	"year":"1979",
 	"age":"64",
 	"geography":"New Orleans, LA",
-	"title":"<a href=\"http://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/\">Guest</a> of Honor <a href=\"http://web.archive.org/web/20090327154715/http://www.prairienet.org/~almahu/after.htm\">Speech</a> at DeepSouthCon",
+	"title":"<a href=\"https://hieronymopolis.wordpress.com/2012/12/03/at-the-sleepy-sailor-a-tribute-to-r-a-lafferty/\">Guest</a> of Honor <a href=\"https://web.archive.org/web/20090327154715/http://www.prairienet.org/~almahu/after.htm\">Speech</a> at DeepSouthCon",
 	"icon":"fa-microphone",
 	"references":[
 		{
@@ -376,7 +376,7 @@
 	"id":"tl-1979-visicalc",
 	"year":"1979",
 	"age":"64",
-	"title":"First PC <a href=\"http://en.wikipedia.org/wiki/VisiCalc\">spreadsheet</a> launched, will <a href=\"http://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-introduction.html\">transform</a> publishing",
+	"title":"First PC <a href=\"https://en.wikipedia.org/wiki/VisiCalc\">spreadsheet</a> launched, will <a href=\"https://www.yetanotherlaffertyblog.com/2014/04/the-man-who-made-models-introduction.html\">transform</a> publishing",
 	"icon":"fa-money",
 	"references":[
 		{
@@ -519,7 +519,7 @@
 	"month":"Dec",
 	"geography":"Broken Arrow, OK",
 	"age":"83",
-	"title":"Health: <a href=\"http://www.ralafferty.org/archive/1997/bkennington-1997-12-28.txt\">confirmed</a> to be in nursing home.",
+	"title":"Health: <a href=\"https://www.ralafferty.org/archive/1997/bkennington-1997-12-28.txt\">confirmed</a> to be in nursing home.",
 	"icon":"fa-medkit",
 	},
 	{
@@ -536,7 +536,7 @@
 	"age":"83",
 	"geography":"Atlanta, GA",
 	"icon":"fa-user",
-	"title":"<a href=\"http://www.fanac.org/fanzines/IGOTS/igots19.htm\">IGOTS 19</a>: Ray's mail for #18 was returned",
+	"title":"<a href=\"https://www.fanac.org/fanzines/IGOTS/igots19.htm\">IGOTS 19</a>: Ray's mail for #18 was returned",
 	"icon":"fa-user",
 	"artifacts":[
 		{
@@ -552,7 +552,7 @@
 	"month":"March",
 	"geography":"Broken Arrow, OK",
 	"age":"84",
-	"title":"Health: <a href=\"http://www.ralafferty.org/archive/1999/mark-1999-03.txt\">update</a> from Ray's nurse.",
+	"title":"Health: <a href=\"https://www.ralafferty.org/archive/1999/mark-1999-03.txt\">update</a> from Ray's nurse.",
 	"icon":"fa-medkit",
 	},
 	{
@@ -561,7 +561,7 @@
 	"month":"May",
 	"age":"84",
 	"geography":"Atlanta, GA",
-	"title":"<a href=\"http://www.fanac.org/fanzines/IGOTS/igots20.htm\">IGOTS 20</a>: D. Knight said that Ray is in nursing home", 
+	"title":"<a href=\"https://www.fanac.org/fanzines/IGOTS/igots20.htm\">IGOTS 20</a>: D. Knight said that Ray is in nursing home", 
 	"icon":"fa-user",
 	"artifacts":[
 		{
@@ -585,19 +585,19 @@
 	"age":"87",
 	"geography":"Broken Arrow, OK",
 	"icon":"fa-medkit",
-	"title":"<a href=\"http://www.ralafferty.org/archive/2002/nkennington-2002-03-20.txt\">Died</a> at nursing home.",
+	"title":"<a href=\"https://www.ralafferty.org/archive/2002/nkennington-2002-03-20.txt\">Died</a> at nursing home.",
 	},
 	{
 	"id":"tl-2002-smith",
 	"year":"2002",
 	"icon":"fa-trophy",
-	"title":"Winner, <a href=\"http://www.cordwainer-smith.com/lafferty.htm\">Rediscovery Award</a>, <em>Cordwainer Smith Foundation</em>",
+	"title":"Winner, <a href=\"https://www.cordwainer-smith.com/lafferty.htm\">Rediscovery Award</a>, <em>Cordwainer Smith Foundation</em>",
 	},
 	{
 	"id":"tl-2003-readercon",
 	"year":"2003",
 	"geography":"Burlington, MA",
-	"title":"<a href=\"http://www.ralafferty.org/archive/2003/bdevney-2003-04-23.txt\">Memorial Guest of Honor</a> at <em>Readercon 15</em>",
+	"title":"<a href=\"https://www.ralafferty.org/archive/2003/bdevney-2003-04-23.txt\">Memorial Guest of Honor</a> at <em>Readercon 15</em>",
 	"icon":"fa-trophy",
 	},
 	{
@@ -621,7 +621,7 @@
 	"month":"April",
 	"geography":"Japan",
 	"icon":"fa-money",
-	"title":"Hardcover <a href=\"http://www.amazon.co.jp/%E7%AC%AC%E5%9B%9B%E3%81%AE%E9%A4%A8-%E6%9C%AA%E6%9D%A5%E3%81%AE%E6%96%87%E5%AD%A6-R%E3%83%BB-%E3%83%BB%E3%83%A9%E3%83%95%E3%82%A1%E3%83%86%E3%82%A3/dp/4336053227/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1418102803&sr=1-1-catcorr&keywords=Fourth+Mansions+lafferty\">translation</a> of <em>Fourth Mansions</em>",
+	"title":"Hardcover <a href=\"https://www.amazon.co.jp/%E7%AC%AC%E5%9B%9B%E3%81%AE%E9%A4%A8-%E6%9C%AA%E6%9D%A5%E3%81%AE%E6%96%87%E5%AD%A6-R%E3%83%BB-%E3%83%BB%E3%83%A9%E3%83%95%E3%82%A1%E3%83%86%E3%82%A3/dp/4336053227/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1418102803&sr=1-1-catcorr&keywords=Fourth+Mansions+lafferty\">translation</a> of <em>Fourth Mansions</em>",
 	},
 	{
 	"id":"tl-2014-centipede",
@@ -644,7 +644,7 @@
 	"year":"2014",
 	"month":"August",
 	"geography":"London, UK",
-	"title":"<a href=\"http://ralafferty.tumblr.com/post/101718354377/lafferty-centennial-panel-at-worldcon\">Panel</a> at World SF Convention<br><a href=\"http://www.theguardian.com/books/booksblog/2014/aug/13/ra-lafferty-secret-sci-fi-genius-poised-for-comeback\">Article</a>, <em>The Guardian</em>",
+	"title":"<a href=\"https://ralafferty.tumblr.com/post/101718354377/lafferty-centennial-panel-at-worldcon\">Panel</a> at World SF Convention<br><a href=\"https://www.theguardian.com/books/booksblog/2014/aug/13/ra-lafferty-secret-sci-fi-genius-poised-for-comeback\">Article</a>, <em>The Guardian</em>",
 	"icon":"fa-user",
 	},
 	{
@@ -653,7 +653,7 @@
 	"month":"November",
 	"geography":"<br>Tulsa, OK<br>AU/CA/UK/USA<br>Japan<br>Washington, DC<br>Oakland, CA",
 	"icon":"fa-user",
-	"title":"Centennial Tributes<br><a href=\"http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete\">Lost and Found</a>, <em>This Land Press</em><br><a href=\"http://ralafferty.tumblr.com/post/102837431377/a-printable-feast\">Feast of Laughter #1</a>, <em>Ktistec Press</em><br><a href=\"http://ralafferty.tumblr.com/post/101900921217/hayakawa-sf-lafferty-centennial-issue\">Hayakawa SF</a><br><a href=\"http://ralafferty.tumblr.com/post/102459043047/lafferty-panel-at-world-fantasy\">Panel</a> at World Fantasy<br><a href=\"http://ralafferty.tumblr.com/post/102404246242/lafferty-in-locus\">November 2014</a>, <em>Locus</em>",
+	"title":"Centennial Tributes<br><a href=\"http://thislandpress.com/11/05/2014/lafferty-lost-and-found/?read=complete\">Lost and Found</a>, <em>This Land Press</em><br><a href=\"https://ralafferty.tumblr.com/post/102837431377/a-printable-feast\">Feast of Laughter #1</a>, <em>Ktistec Press</em><br><a href=\"https://ralafferty.tumblr.com/post/101900921217/hayakawa-sf-lafferty-centennial-issue\">Hayakawa SF</a><br><a href=\"https://ralafferty.tumblr.com/post/102459043047/lafferty-panel-at-world-fantasy\">Panel</a> at World Fantasy<br><a href=\"https://ralafferty.tumblr.com/post/102404246242/lafferty-in-locus\">November 2014</a>, <em>Locus</em>",
 	},
 	{
 	"id":"tl-2015-centipede",
@@ -661,6 +661,51 @@
 	"month":"January",
 	"geography":"USA",
 	"title":"Centipede Press released #2 of 12 collector volumes",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2019-loa",
+	"year":"2019",
+	"month":"September",
+	"geography":"USA",
+	"title":"Library of America reissued <a href=\"https://www.penguinrandomhouse.com/books/645297/past-master-by-r-a-lafferty/\"><em>Past Master</em></a>",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2020-feast",
+	"year":"2020",
+	"month":"December",
+	"geography":"USA",
+	"title":"<a href=\"https://www.feastoflaughter.org/\">Feast of Laughter, Vol. 5</a>, <em>Ktistec Press</em>",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2021-tor",
+	"year":"2021",
+	"month":"February",
+	"geography":"USA",
+	"title":"Tor Essentials published the US edition of <a href=\"https://us.macmillan.com/books/9781250778680/thebestofralafferty/\"><em>The Best of R. A. Lafferty</em></a>",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2021-centipede",
+	"year":"2021",
+	"geography":"USA",
+	"title":"Centipede Press released <a href=\"https://www.centipedepress.com/sf/lafferty6.html\"><em>The Man Who Never Was</em></a>, Collected Short Fiction, Vol. 6",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2023-centipede",
+	"year":"2023",
+	"geography":"USA",
+	"title":"Centipede Press released <a href=\"https://www.centipedepress.com/sf/lafferty7.html\"><em>Mad Man</em></a>, Collected Short Fiction, Vol. 7",
+	"icon":"fa-money",
+	},
+	{
+	"id":"tl-2025-centipede",
+	"year":"2025",
+	"geography":"USA",
+	"title":"Centipede Press released <a href=\"https://www.centipedepress.com/sf/lafferty8.html\"><em>The Man Who Lost His Magic</em></a>, Collected Short Fiction, Vol. 8",
 	"icon":"fa-money",
 	}
     ]
